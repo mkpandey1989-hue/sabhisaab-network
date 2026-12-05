@@ -1,0 +1,1005 @@
+# CHAT - owner (👤) aur bot (🤖) ki baat, 30 din, naya upar. Token/password/secret/phone/email/@handle chhupe.
+Commenter ke comment yahan kabhi nahi (privacy policy). AI: galat/adhoore jawab yahin se pakdo, fix ZIP do.
+
+- 2026-12-06 03:33 🤖 🟢 🔄 Hafte ka khud-upgrade (wapsi ke saath): / • packages: sab taaza ✅ / • Graph jaanch: Google-search wala Gemini nahi chala (gemini-3.7-flash: quota) / • Gemini: gemini-4-argon > gemini-4-carbon > gemini-4-hydrogen / • Website gyaan taaza ✅
+- 2026-12-06 03:16 🤖 🟡 DHYAN Manzoori chahiye / 🆔 sunaa97e | Suno Natak / 📝 पुराना नाप '1 मन' कितने सेर का होता था? #Shorts / ✅ Audit pass (33 jaanch) / ⏰ Jawab na mila to 19:30 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-06 03:11 🤖 🎬 Suno Natak: nayi video ban rahi hai (roz ka schedule, QUIZ FORMAT (zaroori): scene 1 = ek seedha, rochak sawal (3 )
+- 2026-12-06 03:11 🤖 🟡 DHYAN Manzoori chahiye / 🆔 deadbb8f | Labh Lo Deals / 📝 बिजली बिल कम करने का गणित: AC 24°C पर चलाकर ₹1,500 कैसे बचाएं? 💡 / ✅ Audit pass (33 jaanch) / ⏰ Jawab na mila to 21:30 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-06 03:03 🤖 🎬 Labh Lo Deals: nayi video ban rahi hai (roz ka schedule, QUIZ FORMAT (zaroori): scene 1 = ek seedha, rochak sawal (3 )
+- 2026-12-06 03:03 🤖 🟡 DHYAN Manzoori chahiye / 🆔 mon051bd | Sab Hisaab Money / 📝 Y पहेली: 40,8 → 96 तो 24,31 → ? #3259 #Shorts / ✅ Audit pass (34 jaanch) / ⏰ Jawab na mila to 20:30 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-06 02:59 🤖 🟢 📤 Suno Natak: Car Loan Rule: ₹30,000 सैलरी में 10 लाख की कार? 20-4-10 नियम समझें / ✅ youtube: https://youtu.be/Pi4vdwZ3hTc / ✅ facebook: lambi video: reel nahi (sirf Shorts reel bante hain) / ✅ instagram: lambi video: reel nahi / ✅ threads: https://www.threads.com/@***/post/DglPwxHEVqF / ✅ pinterest: https://www.pinterest.com/pin/237916792812116054/ / ✅ dailymotion: https://www.dailymotion.com/video/xc2ozse / ✅ telegram: https://t.me/sabhisaab/435 / ✅ playlist: ✓ playlist mein juda / 🔗 Website: https://sabhisaab.com/car-loan-emi-calculator
+- 2026-12-06 02:59 🤖 📲 WhatsApp channel ke liye (copy karke forward karein): /  / Car Loan Rule: ₹30,000 सैलरी में 10 लाख की कार? 20-4-10 नियम समझें /  / ▶️ https://youtu.be/Pi4vdwZ3hTc / 🌐 https://sabhisaab.com/car-loan-emi-calculator?utm_source=whatsapp&utm_campaign=sunonatak
+- 2026-12-06 02:58 🤖 🟢 🤖 sunb927a: aapka jawab nahi aaya, 3 audit paas hain - Thumb 3 se 02:53 par jayegi.
+- 2026-12-06 02:58 🤖 🎬 Sab Hisaab Money: nayi video ban rahi hai (roz ka schedule, QUIZ FORMAT (zaroori): scene 1 = ek seedha, rochak sawal (3 )
+- 2026-12-06 02:58 🤖 🟡 DHYAN Manzoori chahiye / 🆔 sunb927a | Suno Natak / 📝 Car Loan Rule: ₹30,000 सैलरी में 10 लाख की कार? 20-4-10 नियम समझें / ✅ Audit pass (31 jaanch) / ⏰ Jawab na mila to 02:53 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-06 02:24 🤖 🟢 🛡 Suno Natak: script roki (Policy: The final scene is truncated/incomplete mid-sentence ('जल्दबाज़ी में लिया गया छोटा सा लोन आ').; Avoid national/regional stereotyping such as 'चाइनीज लोन ऐप्स'; use neutral legal terms like 'अवैध' या 'गैर-पंजीकृत लोन ऐप्स' (unregistered/illega). Naya topic le raha hoon.
+- 2026-12-06 02:23 🤖 🟢 Milta-julta title 2026-11-15 ko ja chuka, naya topic le raha hoon.
+- 2026-12-06 02:23 🤖 🎬 Suno Natak: nayi LAMBI video (8-12 min, 30-60 min lagenge) ban rahi hai (hafte ki lambi video)
+- 2026-12-06 02:23 🤖 🟡 DHYAN Manzoori chahiye / 🆔 svcpa1206021025 | Pahadi Hisaab / 📝 कोई भी डिजिटल काम — हो जाएगा | Gmail auto-reply ₹399 se / ✅ Audit pass (5 jaanch) / ⏰ Jawab na mila to 20:00 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-06 02:10 🤖 🟡 DHYAN Manzoori chahiye / 🆔 svcde1206015655 | Labh Lo Deals / 📝 कोई भी डिजिटल काम — हो जाएगा | Meet / Zoom link automation ₹399 se / ✅ Audit pass (5 jaanch) / ⏰ Jawab na mila to 18:00 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-06 01:56 🤖 🟡 DHYAN Manzoori chahiye / 🆔 svcmo1206014331 | Sab Hisaab Money / 📝 कोई भी डिजिटल काम — हो जाएगा | DNS records setup ₹399 se / ✅ Audit pass (5 jaanch) / ⏰ Jawab na mila to 07:00 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-06 01:43 🤖 🟡 DHYAN Manzoori chahiye / 🆔 svcsu1206013008 | Suno Natak / 📝 कोई भी डिजिटल काम — हो जाएगा | Speech likhna ₹29 se / ✅ Audit pass (5 jaanch) / ⏰ Jawab na mila to 05:00 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-06 01:35 🤖 🟢 🩺 SLOT DOCTOR (khud theek kiya, aapka kuch nahi): / • Sab Hisaab Money 20:30 ki video bani nahi thi → dobara bana raha / • Labh Lo Deals 21:30 ki video bani nahi thi → dobara bana raha / • Suno Natak 19:30 ki video bani nahi thi → dobara bana raha
+- 2026-12-06 01:30 🤖 🟢 🩺 SLOT DOCTOR (khud theek kiya, aapka kuch nahi): / • Sab Hisaab Money 20:30 ki video bani nahi thi → dobara bana raha / • Labh Lo Deals 21:30 ki video bani nahi thi → dobara bana raha / • Suno Natak 19:30 ki video bani nahi thi → dobara bana raha
+- 2026-12-06 00:16 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 464 URL | Bing ki ginti 464 | ✅ barabar canary ✅
+- 2026-12-06 00:13 🤖 🧪 Deploy ke baad form jaanch: / ✅ Form ka raasta theek / ✅ website /api: 200 / ✅ seedha worker: 200 / ✅ worker → Telegram / Pichhle 7 din form ki koshish: selftest 30
+- 2026-12-06 00:08 🤖 🔧 Website ke form ka raasta (svc-cfg/api/gupt page) dobara likha. Deploy: ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 464 URL | Bing ki ginti 447 | ✅ Bing ko sitemap dobara bheja (deploy ke baad) canary ✅
+- 2026-12-05 23:58 🤖 📊 Aaj ka services hisaab — 05-12-2026 / 👥 Naye customer: 0 / 📞 Baat: 0 · 🧾 Rate bheje: 0 · 👍 Haan: 0 · ❌ Mana: 0 / 💰 Sale (aaj mila): ₹0 (0 payment) / 📦 Kaam diya (deliver): 0 / 🗓 Is mahine: ₹0 · 0 kaam / 📒 Shuru se ab tak: ₹0 / 📂 Khule kaam: 0 / 🎬 Services video: 4 audit pass, 0 ruki
+- 2026-12-05 23:55 🤖 🟢 🩺 AUTO-DOCTOR (05 Dec 23:55) - roz ki khud-jaanch + khud-sudhaar /  / 🔧 KHUD THEEK KIYA: / • Website badlaav live nahi tha → deploy: ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing /  / ✅ Theek: Website + sitemap (464 URL), /jawab, Bing sitemap: live 464 URL | Bing ki ginti 447, Google index jaanch (2026-12-05), Threads login, Owner-mode, Disk 10%, Video line, Comment jawab, Kaam line
+- 2026-12-05 23:38 🤖 📡 Telegram ka raasta badla: ab 'Cloudflare relay' se baat ho rahi hai (seedha raasta band mila).
+- 2026-12-05 23:36 🤖 🟡 DHYAN Manzoori chahiye / 🆔 pahe8cf1 | Pahadi Hisaab / 📝 उत्तराखंड का राजकीय पुष्प क्या है? #Shorts / ✅ Audit pass (33 jaanch) / ⏰ Jawab na mila to 09:30 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-05 23:30 🤖 🤖 Sabhisaab Network v3.9.8 chalu (24x7).
+- 2026-12-05 23:30 🤖 🎬 Pahadi Hisaab: nayi video ban rahi hai (roz ka schedule, sawal-slot: jaancha hua puzzle/GK)
+- 2026-12-05 22:05 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 464 URL | Bing ki ginti 447 canary ✅
+- 2026-12-05 21:57 🤖 🟢 🩺 AUTO-DOCTOR (05 Dec 21:57) - roz ki khud-jaanch + khud-sudhaar /  / 🔧 KHUD THEEK KIYA: / • /jawab par naya jawab atka tha → jawab website: ✅ 4 file VM par chadh gayi (audit paas). GitHub copy ✅. 1 minute mein bot khud deploy karega (aur ZIP aayi to uske baad). / • Website badlaav live nahi tha → deploy: ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing /  / ✅ Theek: Website + sitemap (464 URL), Bing sitemap: live 464 URL | Bing ki ginti 447, Google index jaanch (2026-12-05), Threads login, Owner-mode, Disk 10%, Video line, Comment jawab, Kaam line
+- 2026-12-05 21:55 🤖 🛡 MASTER AUDIT (05 Dec 21:55): aapke 9 niyam - sab ✅ theek.
+- 2026-12-05 21:50 🤖 🌐 WEBSITE TRAFFIC (GA4, asli log) / • Aaj (2026-12-05, abhi tak - adhoora): 26 log / • Kal (poora): 49 log / • Pichhle 7 din: 278 | usse pehle 7 din: 345 (-20%) / • 👥 FB GROUP link se: aaj 0 | 7 din 0 / • Aaj kahan se: Facebook 17, Seedha 4, LinkedIn 3, Threads 2 / (GA4 1-2 ghante der se ginta hai; 'kal' wala number pakka.)
+- 2026-12-05 21:41 🤖 🟢 📤 Labh Lo Deals: 'अजातशत्रु' का असली अर्थ क्या है? #Shorts / ✅ youtube: https://youtu.be/pfRq9ffTuPM / ✅ facebook: https://www.facebook.com/reel/1547693510534737 / ✅ instagram: https://www.instagram.com/reel/DgkqNUGOkbR/ / ✅ threads: https://www.threads.com/@***/post/DgkqVPkkULH / ✅ telegram: https://t.me/sabhisaab/434 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, IG story nahi (IG upload HTTP 400: {"debug_info":{"retriable":false,"type":) / ✅ answer: jawab Telegram + website (kod #4410) / pinterest: ⏸ Pinterest ki aaj ki surakshit seema (12 pin) poori - kal phir (Pinterest spam niyam ke andar) / dailymotion: ⏸ aaj ki Dailymotion seema (3) poori - baaki video sirf baaki platform par / 🔗 Website: https://sabhisaab.com/jawab#c4410
+- 2026-12-05 21:30 🤖 🟢 📊 Aaj ka haal (v3.9.8) / ⬆️ Upload: 8/10 / • Pahadi Hisaab: waiting Pehle demo, phir paisa | Rate card / pri / • Pahadi Hisaab: waiting पहले डेमो, फिर पैसा | Chhota CRM (lead,  / • Pahadi Hisaab: waiting कोई भी डिजिटल काम — हो जाएगा | मोबाइल /  / • Pahadi Hisaab: waiting कोई भी डिजिटल काम — हो जाएगा | अपना कैलक / • Suno Natak: waiting कोई भी डिजिटल काम — हो जाएगा | ऑनलाइन फ़ / • Suno Natak: waiting कोई भी डिजिटल काम — हो जाएगा | WhatsApp  / • Sab Hisaab Money: waiting कोई भी डिजिटल काम — हो जाएगा | मोबाइल /  / • Labh Lo Deals: waiting कोई भी डिजिटल काम — हो जाएगा | फोटो-साइन / • Suno Natak: waiting कोई भी डिजिटल काम — हो जाएगा | बुकिंग पे / • Sab Hisaab Money: waiting कोई भी डिजिटल काम — हो जाएगा | डोमेन + ह / • Sab Hisaab Money: waiting कोई भी डिजिटल काम — हो जाएगा | LinkedIn  / • Suno Natak: waiting कोई भी डिजिटल काम — हो जाएगा | Question  / • Pahadi Hisaab: waiting कोई भी डिजिटल काम — हो जाएगा | Digital s / • Pahadi Hisaab: waiting कोई भी डिजिटल काम — हो जाएगा | Student m / • Pahadi Hisaab: waiting कोई भी डिजिटल काम — हो जाएगा | Mutual fu / • Suno Natak: waiting कोई भी डिजिटल काम — हो जाएगा | पोस्टर /  / • Suno Natak: waiting कोई भी डिजिटल काम — हो जाएगा | Instagram / • Labh Lo Deals: approved 'अजातशत्रु' का असली अर्थ क्या है? #Short / • Pahadi Hisaab: posted कोई भी डिजिटल काम — हो जाएगा | Hindi awa https://youtu.be/cCQ3L700vlc / • Suno Natak: posted कोई भी डिजिटल काम — हो जाएगा | Email for https://youtu.be/tqsIjCMlAY4 / • Sab Hisaab Money: posted कोई भी डिजिटल काम — हो जाएगा | Notes sum https://youtu.be/WaM-aODeN
+- 2026-12-05 21:10 🤖 🟢 ⏰ dea4465d: YouTube par 21:30 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-05 21:10 🤖 🟢 🤖 dea4465d: aapka jawab nahi aaya, 3 audit paas hain - Thumb 3 se 21:30 par jayegi.
+- 2026-12-05 21:05 🤖 📊 WEBSITE TRAFFIC (sab raaste: Google, Bing, Pinterest, video link, seedha) / • Pichhle 15 din ka roz ausat: 46.5 log, 50 page / • Kal: 49 log, 51 page → ausat se ➖ +5% / • Aaj (abhi tak): 19 log, 19 page
+- 2026-12-05 21:03 🤖 🟢 📓 SEO DIARY · 2026-12-05 /  / 🎯 Suno Natak (khoj: emi kya hota hai) / Sabse tez doosri video: "Volvo 9600 On Road Price | Luxury Coach bus & Loan EMI Break" - 163,882 views/din, 9s / ✅ Unki jeet: Specific high-demand vehicles/gadgets (Tata, Volvo, Activa) aur exact 'On Road Price + EMI Breakdown' direct search traffic attract karte hain.; Short, ultra-focused format (8-11 seconds) retention boost karta hai jisse Shorts feed mein virality milti hai.; Relatable emotional hooks jaise 'Middle-Class Trap' aur 'Salary Rule' high likes aur comments drive karte hain. / ⚠️ Hum peeche kyun: Random math puzzles aur generic riddles mein search intent aur audience retention trigger missing hai.; Titles mein '#2452' jaise numbers metadata space waste karte hain aur SEO boost nahi dete. / 👉 Ab karein: Real-life financial micro-topics par focus karein jaise salary rules, gadget EMI traps, aur vehicle buying breakdowns.; First 2 seconds mein strong visual hook aur text overlay add karein (e.g., 'Kya ₹25k salary mein Fortuner le sakte hain?').; 8-15 second ke fast-paced Shorts format mein exact numbers aur calculations dikhayein. / 💡 Naye topic: Phone EMI Trap: ₹20,000 Ke Phone Par Kitna Hidden Charge Lagta Hai?; Car Loan 20/4/10 Rule: Kitni Salary Par Kaunsi Gaadi Kharidein?; No-Cost EMI Ka Sach: Zero Percent Interest Trap Ya Real Saving? / 🌐 Website: Interactive Hindi 'EMI & Salary Affordability Calculator' tool jahan users apni salary daalkar vehicle/phone budget check kar sakein.; Detailed Hindi Guide P
+- 2026-12-05 21:00 🤖 📌 Story link-sticker yaad (Instagram API nahi deta - aap khud lagayein; reel ke baad Story → Link sticker): / #3939 (Pahadi Hisaab): https://sabhisaab.com/jawab#c3939 / #2552 (Suno Natak): https://sabhisaab.com/jawab#c2552 / #8787 (Sab Hisaab Money): https://sabhisaab.com/jawab#c8787
+- 2026-12-05 20:49 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 464 URL | Bing ki ginti 447 canary ✅
+- 2026-12-05 20:40 🤖 🟢 📤 Sab Hisaab Money: त्रिभुज के शिखर से आधार पर 3 रेखाएँ (आधार के 4 हिस्से) - #Shorts / ✅ youtube: https://youtu.be/bfr9glqzAtY / ✅ facebook: https://www.facebook.com/reel/2396606577752063 / ✅ instagram: https://www.instagram.com/reel/DgkjWGrvHNR/ / ✅ threads: https://www.threads.com/@***/post/DgkjePsCOhr / ✅ telegram: https://t.me/sabhisaab/433 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, FB photo-post https://www.facebook.com/1322950490911948_122118992517533088, IG story / ✅ answer: jawab Telegram + website (kod #8787) / pinterest: ⏸ Pinterest ki aaj ki surakshit seema (12 pin) poori - kal phir (Pinterest spam niyam ke andar) / dailymotion: ⏸ aaj ki Dailymotion seema (3) poori - baaki video sirf baaki platform par / 🔗 Website: https://sabhisaab.com/jawab#c8787
+- 2026-12-05 20:10 🤖 🟢 ⏰ mon643a5: YouTube par 20:30 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-05 20:10 🤖 🟢 🤖 mon643a5: aapka jawab nahi aaya, 3 audit paas hain - Thumb 2 se 20:30 par jayegi.
+- 2026-12-05 20:07 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 464 URL | Bing ki ginti 447 canary ✅
+- 2026-12-05 20:03 🤖 🟢 📤 Labh Lo Deals: कोई भी डिजिटल काम — हो जाएगा | Aay praman patra apply guide ₹49 se / ✅ youtube: https://youtu.be/1nqfP6CwrMo / ✅ facebook: https://www.facebook.com/reel/1668116308383697 / ✅ instagram: https://www.instagram.com/reel/Dgkf84_TqMN/ / ✅ threads: https://www.threads.com/@***/post/DgkgFM3io6Z / ✅ telegram: https://t.me/sabhisaab/431 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, IG story / pinterest: ⏸ Pinterest ki aaj ki surakshit seema (12 pin) poori - kal phir (Pinterest spam niyam ke andar) / dailymotion: ⏸ aaj ki Dailymotion seema (3) poori - baaki video sirf baaki platform par / 🔗 Website: https://sabhisaab.com/services-list
+- 2026-12-05 20:03 🤖 💡 Is hafte comment se seekh (naam kabhi nahi): / • Ruchi: Viewers sabse zyada quiz ke uttar dene (A, B, C, D choose karne), ganitiye paheliyan hal karne aur Rajya-vishesh GK (jaise Uttarakhand itihas/sanskriti) mein ruchi le rahe hain. / • Naye vishay: Bharat ke Rajyon ka Itihas aur Sanskriti (GK); Rishton se judi Paheliyan (Blood Relations); Sankhya aur Tarakik Ganit Paheliyan (Math Logic) / • Log puchh/galat samajh rahe: Log sahi uttar ke piche ka karan/tareekh (jaise 9 November 2000) batane par zor de rahe hain aur motivational videos banane ki maang kar rahe hain.
+- 2026-12-05 19:59 🤖 🟢 🩺 AUTO-DOCTOR (05 Dec 19:59) - roz ki khud-jaanch + khud-sudhaar /  / 🔧 KHUD THEEK KIYA: / • /jawab par naya jawab atka tha → jawab website: ✅ 4 file VM par chadh gayi (audit paas). GitHub copy ✅. 1 minute mein bot khud deploy karega (aur ZIP aayi to uske baad). / • Website badlaav live nahi tha → deploy: ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing /  / ✅ Theek: Website + sitemap (464 URL), Bing sitemap: live 464 URL | Bing ki ginti 447, Google index jaanch (2026-12-05), Threads login, Owner-mode, Disk 10%, Video line, Comment jawab, Kaam line
+- 2026-12-05 19:44 🤖 🟢 ⏰ svcde1205021048: YouTube par 20:00 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-05 19:44 🤖 🟢 📤 Suno Natak: संदिग्ध: 'मैं दिन भर घर पर AC में सोया' - उस दिन पूरे शह #Shorts / ✅ youtube: https://youtu.be/IcZzoBKtw78 / ✅ facebook: https://www.facebook.com/reel/1516575183663392 / ✅ instagram: https://www.instagram.com/reel/Dgkc9ukhCVt/ / ✅ threads: https://www.threads.com/@***/post/DgkdIp8Cr_T / ✅ telegram: https://t.me/sabhisaab/430 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, IG story / ✅ answer: jawab Telegram + website (kod #2552) / pinterest: ⏸ Pinterest ki aaj ki surakshit seema (12 pin) poori - kal phir (Pinterest spam niyam ke andar) / dailymotion: ⏸ Dailymotion: aaj ki bachi 1 jagah services video ke liye rakhi (services pehle) / 🔗 Website: https://sabhisaab.com/jawab#c2552
+- 2026-12-05 19:40 🤖 🟢 🤖 svcde1205021048: aapka jawab nahi aaya, 3 audit paas hain - Thumb 2 se 20:00 par jayegi.
+- 2026-12-05 19:17 🤖 ✅ सही जवाब और आसान तरीका यहाँ: https://sabhisaab.com/jawab?utm_source=facebook_group&utm_campaign=pahadi&utm_content=c3939#c3939
+- 2026-12-05 19:17 🤖 🧠 पहाड़ी संस्कृति में पैरों में पहना जाने वाला चांदी का कड़ा क्या कहलाता है? / A) पैंजरी  B) पौंछी  C) झांझर  D) गुलबंद / 👇 सही जवाब: https://sabhisaab.com/jawab?utm_source=facebook_group&utm_campaign=pahadi&utm_content=c3939#c3939 / 🤔 पहले खुद सोचिए, फिर जवाब देखिए
+- 2026-12-05 19:17 🤖 👥 FACEBOOK GROUP - 3 line (See more se pehle sab dikhega). Post karte waqt neeche bana LINK CARD ka ❌ MAT dabana - wo poora card clickable hai. Har group mein alag sawal maango.
+- 2026-12-05 19:17 🤖 📋 Facebook GROUP ki post (Pahadi Hisaab, reel #3939, 2026-12-05) - har sandesh lamba dabao → Copy. Ye sawal Facebook GROUP ke liye dobara nahi aayega. Abhi 96 naye aur baaki. / Maang sakte ho: '<brand> <platform> post' - jaise 'pahadi fb group post', 'money insta post', 'sab platform post'.
+- 2026-12-05 19:17 👤 facebook post
+- 2026-12-05 19:15 🤖 🔎 Quora par ye sawal khojein (ya naya poochhein): 1 bigha me kitne square feet hote hain? /  / — JAWAB (copy) — / Ye rajya par depend karta — kahin ~27,000 sq ft, kahin kam-zyada. Apne ilaake ka confirm karein. /  / पूरा हिसाब / कैलकुलेटर (Bigha, Gaj, Acre, Square Feet): https://sabhisaab.com/area-guide?utm_source=quora&utm_medium=share&utm_campaign=answer /  / 💡 Upar apne shabdon mein 1 line jod dein (jaise apna anubhav) - Quora aise jawab zyada dikhata hai.
+- 2026-12-05 19:15 🤖 ❓ QUORA - is link par sawal dhoondho (na mile to yahi sawal khud poochho, phir jawab do): / https://www.quora.com/search?q=1%20bigha%20me%20kitne%20square%20feet%20hote%20hain%3F
+- 2026-12-05 19:15 🤖 🧠 ऐसी कौन सी चीज़ है जिसके पास गर्दन है पर सिर नहीं? / A) मटका  B) सुराही  C) शर्ट  D) बोतल / 👇 सही जवाब: https://sabhisaab.com/jawab?utm_source=facebook_group&utm_campaign=deals&utm_content=c8996#c8996 / 🤔 पहले खुद सोचिए, फिर जवाब देखिए
+- 2026-12-05 19:15 🤖 👥 DUSRE KE FACEBOOK GROUP (GK / exam / pahadi groups - aap member ho, admin nahi). Facebook niyam: din mein 2-3 group se zyada nahi, ek hi text ek saath sab group mein nahi, group ke 'Rules' padhein; jahan link mana ho wahan link hata kar 'jawab comment mein' likhein. Admin manzoori maange to intezaar karein - baar-baar post = spam.
+- 2026-12-05 19:15 🤖 🏔️ Bageshwar ka Mausam, Jungle aur Jeev-Jantu /  / Bageshwar ka mausam aur jungle: Pindari, Kausani aur Kanda — har mahine ka mausam, barf, ped-paudhe, jadi-booti aur jeev-jantu. /  / ✔️ Bageshwar: Mausam ke Zone aur 12 Mahine ka Mausam / ✔️ Bageshwar: National Park, Wildlife Sanctuary aur Sanrakshit Kshetra / ✔️ Bageshwar: Jungle ke Prakar aur Dev Van (Pavitra Van) /  / 🔗 Link bio mein - Sab Hisaab / #Uttarakhand #Hindi
+- 2026-12-05 19:15 🤖 📸 INSTAGRAM / MOJ / SHARECHAT - wahi banner + ye chhota text (yahan caption ka link click nahi hota)
+- 2026-12-05 19:15 🤖 🏔️ Bageshwar ka Mausam, Jungle aur Jeev-Jantu /  / Bageshwar ka mausam aur jungle: Pindari, Kausani aur Kanda — har mahine ka mausam, barf, ped-paudhe, jadi-booti aur jeev-jantu. /  / Is page par: / ✔️ Bageshwar: Mausam ke Zone aur 12 Mahine ka Mausam / ✔️ Bageshwar: National Park, Wildlife Sanctuary aur Sanrakshit Kshetra / ✔️ Bageshwar: Jungle ke Prakar aur Dev Van (Pavitra Van) / ✔️ Bageshwar: Bugyal / Payar (Oonche Ghaas ke Maidan) / ✔️ Bageshwar: Jadi-Booti aur Paramparik Paudha-Gyan /  / Poori jaankari (free, bina login): https://sabhisaab.com/bageshwar-mausam-jungle?utm_source=fbgroup&utm_medium=social&utm_campaign=group_uk /  / Kaam ka laga to save rakhiye - zaroorat par kaam aayega 🙏 / #Uttarakhand #PahadiJankari #Hindi
+- 2026-12-05 19:15 🤖 👥 FACEBOOK GROUP / WHATSAPP / THREADS - upar wali BANNER photo lagao, phir ye text (link click hota hai)
+- 2026-12-05 19:15 🤖 🧠 आज का सवाल /  / पहाड़ी संस्कृति में पैरों में पहना जाने वाला चांदी का कड़ा क्या कहलाता है? /  / A) पैंजरी / B) पौंछी / C) झांझर / D) गुलबंद /  / 👇 सही जवाब + तरीका: / https://sabhisaab.com/jawab?utm_source=whatsapp_status&utm_medium=answer&utm_campaign=pahadi&utm_content=c3939#c3939
+- 2026-12-05 19:15 🤖 📱 WHATSAPP STATUS (lamba dabao → Copy → Status par paste; saath mein aaj ki video ka screenshot lagayein)
+- 2026-12-05 19:15 🤖 🧰 AAJ KI SHARE KIT - 5 minute. Har sandesh alag hai: lamba dabao → Copy → wahan paste.
+- 2026-12-05 19:10 🤖 🟢 ⏰ sun08b06: YouTube par 19:30 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-05 19:10 🤖 🟢 🤖 sun08b06: aapka jawab nahi aaya, 3 audit paas hain - Thumb 2 se 19:30 par jayegi.
+- 2026-12-05 18:45 🤖 📣 Aaj ka Uttarakhand page share: https://sabhisaab.com/bageshwar-gk-exam-career → FB, Threads, Telegram
+- 2026-12-05 18:37 🤖 🎬 Dailymotion: svcmo1205015711 ab chali gayi (dobara koshish 1) ✅ https://www.dailymotion.com/video/xc2ksua
+- 2026-12-05 18:30 🤖 💼 LinkedIn shaam ki post (free tool) gayi ✅ / https://www.linkedin.com/feed/update/urn:li:share:7534964829049102336/
+- 2026-12-05 18:07 🤖 🟢 📤 Sab Hisaab Money: कोई भी डिजिटल काम — हो जाएगा | Notes summary ₹29 se / ✅ youtube: https://youtu.be/WaM-aODeNC4 / ✅ facebook: https://www.facebook.com/reel/1468784488121608 / ✅ instagram: https://www.instagram.com/reel/DgkSrYGhqKK/ / ✅ threads: https://www.threads.com/@***/post/DgkSzveERIx / ✅ telegram: https://t.me/sabhisaab/428 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, IG story / pinterest: ⏸ Pinterest ki aaj ki surakshit seema (12 pin) poori - kal phir (Pinterest spam niyam ke andar) / dailymotion: 🔁 Dailymotion se network toota - bot 30 min baad khud dobara bhejega / 🔗 Website: https://sabhisaab.com/services-list
+- 2026-12-05 17:40 🤖 🟢 ⏰ svcmo1205015711: YouTube par 18:00 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-05 17:40 🤖 🟢 🤖 svcmo1205015711: aapka jawab nahi aaya, 3 audit paas hain - Thumb 1 se 18:00 par jayegi.
+- 2026-12-05 12:45 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: 1 badle URL bheje ✅ 🗺 Bing sitemap: live 464 URL | Bing ki ginti 463 canary ✅
+- 2026-12-05 12:44 🤖 📖 Web Story LIVE + sitemap mein: https://sabhisaab.com/stories/deals-quiz-2026-w49 / (Bing ko bot ne bhej diya. Google ka link 11:40 ki '🔎 GOOGLE INDEXING' suchi mein aayega - abhi kuch nahi karna)
+- 2026-12-05 11:45 🤖 🔎 <b>GOOGLE INDEXING - aaj Request karne wale (13 page) - jo SACH MEIN index nahi</b> / 📊 Kul page (sitemap): <b>463</b> | Google index ✅ <b>443</b> | baaki ⏳ <b>20</b> / Har page: sitemap mein ✅ | live ✅ | Google se abhi-abhi taaza jaancha - index NAHI. Jo index ho chuke wo yahan kabhi nahi. / Google roz ~10 Request leta hai: upar se 10 aaj, baaki kal (yahi suchi kal chhoti hoke aayegi). /  / 1. <code>https://sabhisaab.com/nainital-basna-workation</code> /     <i>naya page</i> / 2. <code>https://sabhisaab.com/tehri-garhwal-sarkari-seva</code> /     <i>naya page</i> / 3. <code>https://sabhisaab.com/stories/money-quiz-2026-w49</code> /     <i>naya page</i> / 4. <code>https://sabhisaab.com/stories/sunonatak-quiz-2026-w46</code> /     <i>index se nikla - Google aaya, index nahi kiya</i> / 5. <code>https://sabhisaab.com/fire-number-calculator</code> /     <i>Google ko pata hi nahi</i> / 6. <code>https://sabhisaab.com/number-system-converter</code> /     <i>Google ko pata hi nahi</i> / 7. <code>https://sabhisaab.com/delivery-date-calculator</code> /     <i>Google ne dekha, index nahi kiya</i> / 8. <code>https://sabhisaab.com/random-number-generator</code> /     <i>Google ne dekha, index nahi kiya</i> / 9. <code>https://sabhisaab.com/stopwatch-online</code> /     <i>Google ne dekha, index nahi kiya</i> / 10. <code>https://sabhisaab.com/notice-period-buyout-calculator</code> /     <i>Google ne dekha, index nahi kiya</i> / 11. <code>https://sabhisaab.com/services-demo</code> /     <i>Google ne dekha, index nahi kiya</i> / 12. <code>http
+- 2026-12-05 11:40 🤖 🟢 🩺 AUTO-DOCTOR (05 Dec 11:40) - roz ki khud-jaanch + khud-sudhaar /  / 🤖 BOT KHUD KAR RAHA (aapka kuch nahi): / • Ek kaam 90 min se chal raha: <lambda> () - na ruke to '🩺 Sab theek?' / restart /  / ✅ Theek: Website + sitemap (463 URL), /jawab, Bing sitemap: live 463 URL | Bing ki ginti 463 | ✅ barabar, Google index jaanch (2026-12-05), Threads login, Owner-mode, Disk 10%, Video line, Deploy, Comment jawab
+- 2026-12-05 10:03 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 463 URL | Bing ki ginti 463 | ✅ barabar canary ✅
+- 2026-12-05 09:55 🤖 🟢 🩺 AUTO-DOCTOR (05 Dec 09:55) - roz ki khud-jaanch + khud-sudhaar /  / 🔧 KHUD THEEK KIYA: / • /jawab par naya jawab atka tha → jawab website: ✅ 5 file VM par chadh gayi (audit paas). GitHub copy ✅. 1 minute mein bot khud deploy karega (aur ZIP aayi to uske baad). / • Website badlaav live nahi tha → deploy: ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: 1 badle URL bheje ✅ 🗺 Bing sitemap: live 463 URL |  /  / ✅ Theek: Website + sitemap (463 URL), Bing sitemap: live 463 URL | Bing ki ginti 463 | ✅ barabar, Google index jaanch (2026-12-05), Threads login, Owner-mode, Disk 10%, Video line, Comment jawab
+- 2026-12-05 09:39 🤖 🟢 📤 Pahadi Hisaab: पहाड़ी संस्कृति में पैरों में पहना जाने वाला चांदी का कड #Shorts / ✅ youtube: https://youtu.be/5YweuYB6pp4 / ✅ facebook: https://www.facebook.com/reel/3553304074848532 / ✅ instagram: https://www.instagram.com/reel/DgjX0IpBMTX/ / ✅ threads: https://www.threads.com/@***/post/DgjX367isNk / ✅ pinterest: https://www.pinterest.com/pin/237916792812102792/ / ✅ telegram: https://t.me/sabhisaab/427 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, FB photo-post https://www.facebook.com/1290710064135740_122117262801518557, IG story / ✅ answer: jawab Telegram + website (kod #3939) / dailymotion: ⏸ Dailymotion: aaj ki bachi 1 jagah services video ke liye rakhi (services pehle) / 🔗 Website: https://sabhisaab.com/jawab#c3939
+- 2026-12-05 09:15 🤖 🟢 💼 ✅ LinkedIn (Sab Hisaab Page) par post bani - sawal #8996 (Labh Lo Deals) / https://www.linkedin.com/feed/update/urn:li:share:7534825176870432769/
+- 2026-12-05 09:10 🤖 🟢 ⏰ pah006c1: YouTube par 09:30 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-05 09:10 🤖 🟢 🤖 pah006c1: aapka jawab nahi aaya, 3 audit paas hain - Thumb 2 se 09:30 par jayegi.
+- 2026-12-05 08:30 🤖 🟢 📰 Aaj ki kaam ki khabar (source ke saath, aapki manzoori se): / • Sab Hisaab Money: केनरा बैंक ने क्रेडिट कार्ड और SMS अलर्ट से जुड़े नियमों में बदलाव का ऐलान किया है। ये नए नियम 1 जनवरी 2027 से लागू होंगे। source: MP Breaking News /   https://news.google.com/rss/articles/CBMimwFBVV95cUxPQXAySU54RlFlbFNIdUhad2NNeG1DVHUtR21P***?oc=5 / • Sab Hisaab Money: पर्सनल लोन के लिए बार-बार आवेदन करने से नुकसान हो सकता है, जिससे अच्छा सिबिल स्कोर भी काम नहीं आता। source: The Economic Times Hindi /   https://news.google.com/rss/articles/CBMi3AFBVV95cUxORXcxa0hoUEJnSzBNZlI4MmdsN0dlbGhJZWdiY2NNLU5mTTBuYXBuOFZoY08wcGZ1d1hBWDZrcGFPbWg0YXh1UFlBSmhNX0lidUN0Ny10d2ZyWUx5ZGwxQXBSRDdiMVpfaGFfaGl5LXRUZWFpT0toWnkxcUdneElUbXk5QmlXaE9UZmZZOFdKU3A2UndRcFdmWl83US1rdGFNYWZmV0g1QlZHZm1MYTI0TFdjM0puVUNOc2J0M1dhMzl6MUtQMHhqUkJaQXlMb1ZaS0VDUUgySEZSOF9N0gHiAUFVX3lxTFB0RU9PRDN3QTJTTzExZjZQZ2hodXliUm8tc19HYXhLa2RsN2ZnbHJCVEtqV1dNQ0NydV9aSTlnMm9HS1pKTlFLT21ZUDVYWnFRRE5GZFNXdjFoek1ORkZfblVXdkhjcC1WLUNaRVhoZDlLby1YN1Y4eEl6dmhpM0VxRmtsMEtvOUs1T3ItQkg5d1lqQkVlZGhYWTBaRDJTWmZQaVpSc2dnS3h3b051OGR6QTVvUEc3d1ptcFpXNDlyczlvQjlNS0E3WFlETmY1VVNLQXRveVdlaW9HYndFdERvYVE?oc=5 / • Pahadi Hisaab: उत्तराखंड में बैणी-भुली योजना को मंजूरी दी गई है। राज्य में अब तक 3.5 लाख महिलाएं लखपति दीदी बन चुकी हैं। source: Navbharat Live /   https://news.google.com/rss/articles/CBMitgFBVV95cUxNNlNVY0FZMmxqSmJZc25oUEpkTVJsSlhUOVVRdDJzZ0tYcjdEMURXbVI4Y3BlRDRNem1qcTUwUVYzV1RZUVlzczEwVThGZmhYeFVvc094QkYzazdCZ2RfbXZnSllmSE9yS0NLNnBoUmdpR29RRHlNNTRERzd6NmFrc1
+- 2026-12-05 08:00 🤖 🅱️ BING - roz ki report (Google report ke saath) / • Bing index mein (Bing ki ginti): 125 (+0 pichhli baar se) / • Kal Bing ne crawl kiye: 12 | crawl error: 0 / • 🗺 Bing sitemap: live 463 URL | Bing ki ginti 463 | ✅ barabar / • Site ke page: 447 | Bing search mein dikh chuke (pakka index): 17 / • Bing ne crawl kiye: 61 | kabhi crawl nahi: 378 | jaanch baaki: 8 / • Bing search (14 din, Bing hafte-wari deta hai): 21 baar dikha, 3 click / • Aaj 06:40 Bing ko bheje: 26 (quota 100, hamari seema 50) - naya Uttarakhand page (queue): 8, Google index nahi: 1, Bing ne kabhi crawl nahi kiya: 15, crawl hua, Bing index ka saboot nahi: 2 / • Kul Bing API se bheje: 437 alag page (ek page 14/30 din mein ek baar) / • Bing ne kya bola (2026-12-05): ✅ manzoor (HTTP 200) - 26 URL / • 🏔️ Uttarakhand: kul 264 | live 176 | Bing ko bheje 168 | Bing search mein dikhe 0 | live par index ka saboot nahi 176 | queue mein baaki 88 / 🔎 Google index (Uttarakhand): 167/176 live page index mein | Google ne jaanche 168 /    Abhi index nahi (1): tehri-garhwal-sarkari-seva / 🔎 Poori website: 443/455 URL index mein /    Index se nikle (abhi tak wapas nahi) 1: *** /    Har page ki wajah: '🩺 Website doctor' / 📈 Google search (28 din): 89 Uttarakhand page dikhe, 264 baar dikhe, 4 click /    Sabse zyada: /    • https://sabhisaab.com/haridwar-uttarakhand - 13 baar dikha /    • https://sabhisaab.com/haridwar-sanskriti-tyohar - 12 baar dikha /    • https://sabhisaab.com/haridwar-zila-prashasan - 11 baar dikha / • Abhi Bing index ka saboot nahi: 430 page - bot r
+- 2026-12-05 07:30 🤖 🟢 🗓 2026-12-05 | शनिवार | मार्गशीर्ष कृष्ण पक्ष द्वादशी | Vikram Samvat 2083 / 📅 2026-12-05: koi pakka (verify kiya) khaas din nahi mila.
+- 2026-12-05 07:12 🤖 🏔️ Aaj 8 naya page LIVE (Uttarakhand) - live sitemap mein pakka ✅: / 1. https://sabhisaab.com/udham-singh-nagar-sarkari-seva / 2. https://sabhisaab.com/bageshwar-sarkari-seva / 3. https://sabhisaab.com/champawat-sarkari-seva / 4. https://sabhisaab.com/uttarakhand-prashasan-arthvyavastha / 5. https://sabhisaab.com/dehradun-basna-workation / 6. https://sabhisaab.com/nainital-basna-workation / 7. https://sabhisaab.com/haridwar-basna-workation / 8. https://sabhisaab.com/rudraprayag-basna-workation /  / 👉 Google 'Request indexing' ke link aaj 11:40 ki ek hi suchi '🔎 GOOGLE INDEXING' mein (sabse upar). Abhi kuch nahi karna. / Bing + IndexNow + Google sitemap: bot ne khud bhej diya. /  / Baaki 88 page, roz 8 = ~11 din. 'queue haal' se poora haal.
+- 2026-12-05 07:10 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: 8 badle URL bheje ✅ 🗺 Bing sitemap: live 463 URL | Bing ki ginti 447 | ✅ Bing ko sitemap dobara bheja (deploy ke baad) canary ✅
+- 2026-12-05 07:10 🤖 🟡 DHYAN 🌐 Website mein badlaav pakda: / 🆕 Naye page (video topic mein apne aap): /bageshwar-sarkari-seva, /champawat-sarkari-seva, /dehradun-basna-workation, /haridwar-basna-workation, /nainital-basna-workation, /rudraprayag-basna-workation, /udham-singh-nagar-sarkari-seva, /uttarakhand-prashasan-arthvyavastha
+- 2026-12-05 07:03 🤖 🟢 📤 Suno Natak: कोई भी डिजिटल काम — हो जाएगा | Email forwarding ₹399 se / ✅ youtube: https://youtu.be/tqsIjCMlAY4 / ✅ facebook: https://www.facebook.com/reel/1485418500403622 / ✅ instagram: https://www.instagram.com/reel/DgjGqivhrFl/ / ✅ threads: https://www.threads.com/@***/post/DgjGzgPiiC9 / ✅ pinterest: https://www.pinterest.com/pin/237916792812100732/ / ✅ dailymotion: https://www.dailymotion.com/video/xc2h81u / ✅ telegram: https://t.me/sabhisaab/426 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, IG story / 🔗 Website: https://sabhisaab.com/services-list
+- 2026-12-05 07:01 🤖 🟢 🙏 Auto story/post: मार्गशीर्ष कृष्ण एकादशी -> Pahadi Hisaab FB FB story, IG IG story, Telegram
+- 2026-12-05 06:45 🤖 📡 Telegram ka raasta badla: ab 'Cloudflare relay' se baat ho rahi hai (seedha raasta band mila).
+- 2026-12-05 06:40 🤖 🟢 ⏰ svcsu1205014340: YouTube par 07:00 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-05 06:40 🤖 🟢 🤖 svcsu1205014340: aapka jawab nahi aaya, 3 audit paas hain - Thumb 2 se 07:00 par jayegi.
+- 2026-12-05 06:00 🤖 🟢 Subah ki jaanch: sab theek (website, privacy policy, logins, Gemini, disk).
+- 2026-12-05 05:33 🤖 🎬 Dailymotion: svcpa1205013010 ab chali gayi (dobara koshish 1) ✅ https://www.dailymotion.com/video/xc2gw7i
+- 2026-12-05 05:03 🤖 🟢 📤 Pahadi Hisaab: कोई भी डिजिटल काम — हो जाएगा | Hindi awaaz se likhna ₹79 se / ✅ youtube: https://youtu.be/cCQ3L700vlc / ✅ facebook: https://www.facebook.com/reel/1526510539335633 / ✅ instagram: https://www.instagram.com/reel/Dgi46h5JqLM/ / ✅ threads: https://www.threads.com/@***/post/Dgi5DNqkYsW / ✅ pinterest: https://www.pinterest.com/pin/237916792812099526/ / ✅ telegram: https://t.me/sabhisaab/424 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, IG story / dailymotion: 🔁 Dailymotion se network toota - bot 30 min baad khud dobara bhejega / 🔗 Website: https://sabhisaab.com/services-list
+- 2026-12-05 04:40 🤖 🟢 ⏰ svcpa1205013010: YouTube par 05:00 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-05 04:40 🤖 🟢 🤖 svcpa1205013010: aapka jawab nahi aaya, 3 audit paas hain - Thumb 1 se 05:00 par jayegi.
+- 2026-12-05 03:44 🤖 🌐 WEBSITE TRAFFIC (GA4, asli log) / • Aaj (2026-12-05, abhi tak - adhoora): 0 log / • Kal (poora): 49 log / • Pichhle 7 din: 252 | usse pehle 7 din: 345 (-27%) / • 👥 FB GROUP link se: aaj 0 | 7 din 0 / (GA4 1-2 ghante der se ginta hai; 'kal' wala number pakka.)
+- 2026-12-05 03:44 🤖 <b>🌐 WEBSITE PAR LOG - KAHAN SE (GA4 asli, log = activeUsers)</b> / <pre>Kahan se    Aaj  Kal  7din / -------------------------- / Facebook      0   37   206 / LinkedIn      0    3    16 / Threads       0    5    12 / Seedha        0    2    10 / Baaki         0    0     4 / Instagram     0    0     2 / Anjaan        0    1     1 / Bing          0    1     1 / -------------------------- / KUL (asli)    0   49   252</pre> / <b>Brand-wise (7 din)</b> / <pre>7 din       Pah  Mon Deal Suno Baaki / ------------------------------------ / Facebook     41   38   49   21   57 / LinkedIn      0    3    5    0    8 / Threads       0    1    4    0    7 / Seedha        0    0    0    0   10 / Baaki         0    0    0    0    4 / Instagram     0    0    0    0    2 / Anjaan        0    0    0    0    1 / Bing          0    0    0    0    1</pre> / Brand = hamare link ka utm (Pah=Pahadi, Mon=Money, Deal=Labh Lo Deals, Suno=Suno Natak; Baaki = bina brand wala link - Uttarakhand/tool page ka link, Google search, seedha). Ek aadmi do raaste se aaye to dono mein ginta hai, isliye KUL (asli) alag hai. GA4 1-2 ghante der se ginta hai - 'Kal' pakka.
+- 2026-12-05 03:44 🤖 🔎 Google Analytics se asli ginti (aaj, kal, 7 din) la raha hoon...
+- 2026-12-05 03:44 👤 Link se traffic
+- 2026-12-05 02:23 🤖 🟡 DHYAN Manzoori chahiye / 🆔 svcde1205021048 | Labh Lo Deals / 📝 कोई भी डिजिटल काम — हो जाएगा | Aay praman patra apply guide ₹49 se / ✅ Audit pass (5 jaanch) / ⏰ Jawab na mila to 20:00 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-05 02:10 🤖 🟡 DHYAN Manzoori chahiye / 🆔 svcmo1205015711 | Sab Hisaab Money / 📝 कोई भी डिजिटल काम — हो जाएगा | Notes summary ₹29 se / ✅ Audit pass (5 jaanch) / ⏰ Jawab na mila to 18:00 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-05 01:57 🤖 🟡 DHYAN Manzoori chahiye / 🆔 svcsu1205014340 | Suno Natak / 📝 कोई भी डिजिटल काम — हो जाएगा | Email forwarding ₹399 se / ✅ Audit pass (5 jaanch) / ⏰ Jawab na mila to 07:00 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-05 01:43 🤖 🟡 DHYAN Manzoori chahiye / 🆔 svcpa1205013010 | Pahadi Hisaab / 📝 कोई भी डिजिटल काम — हो जाएगा | Hindi awaaz se likhna ₹79 se / ✅ Audit pass (5 jaanch) / ⏰ Jawab na mila to 05:00 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-05 00:14 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 455 URL | Bing ki ginti 455 | ✅ barabar canary ✅
+- 2026-12-05 00:06 🤖 🟢 🩺 AUTO-DOCTOR (05 Dec 00:06) - roz ki khud-jaanch + khud-sudhaar /  / 🔧 KHUD THEEK KIYA: / • Website badlaav live nahi tha → deploy: ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing /  / ✅ Theek: Website + sitemap (455 URL), /jawab, Bing sitemap: live 455 URL | Bing ki ginti 447, Google index jaanch (2026-12-04), Threads login, Owner-mode, Disk 10%, Video line, Comment jawab, Kaam line
+- 2026-12-05 00:05 🤖 🧪 Deploy ke baad form jaanch: / ✅ Form ka raasta theek / ✅ website /api: 200 / ✅ seedha worker: 200 / ✅ worker → Telegram / Pichhle 7 din form ki koshish: selftest 32
+- 2026-12-05 00:00 🤖 🔧 Website ke form ka raasta (svc-cfg/api/gupt page) dobara likha. Deploy: line mein (3 min mein apne aap)
+- 2026-12-04 23:58 🤖 📊 Aaj ka services hisaab — 04-12-2026 / 👥 Naye customer: 0 / 📞 Baat: 0 · 🧾 Rate bheje: 0 · 👍 Haan: 0 · ❌ Mana: 0 / 💰 Sale (aaj mila): ₹0 (0 payment) / 📦 Kaam diya (deliver): 0 / 🗓 Is mahine: ₹0 · 0 kaam / 📒 Shuru se ab tak: ₹0 / 📂 Khule kaam: 0
+- 2026-12-04 23:48 🤖 🟡 DHYAN Manzoori chahiye / 🆔 sun08b06 | Suno Natak / 📝 संदिग्ध: 'मैं दिन भर घर पर AC में सोया' - उस दिन पूरे शह #Shorts / ✅ Audit pass (33 jaanch) / ⏰ Jawab na mila to 19:30 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-04 23:44 🤖 🎬 Suno Natak: nayi video ban rahi hai (roz ka schedule, sawal-slot: jaancha hua puzzle/GK)
+- 2026-12-04 23:44 🤖 🟡 DHYAN Manzoori chahiye / 🆔 dea4465d | Labh Lo Deals / 📝 'अजातशत्रु' का असली अर्थ क्या है? #Shorts / ✅ Audit pass (33 jaanch) / ⏰ Jawab na mila to 21:30 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-04 23:38 🤖 🎬 Labh Lo Deals: nayi video ban rahi hai (roz ka schedule, sawal-slot: jaancha hua puzzle/GK)
+- 2026-12-04 23:38 🤖 🟡 DHYAN Manzoori chahiye / 🆔 mon643a5 | Sab Hisaab Money / 📝 त्रिभुज के शिखर से आधार पर 3 रेखाएँ (आधार के 4 हिस्से) - #Shorts / ✅ Audit pass (34 jaanch) / ⏰ Jawab na mila to 20:30 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-04 23:35 🤖 🎬 Sab Hisaab Money: nayi video ban rahi hai (roz ka schedule, sawal-slot: jaancha hua puzzle/GK)
+- 2026-12-04 23:35 🤖 🟡 DHYAN Manzoori chahiye / 🆔 pah006c1 | Pahadi Hisaab / 📝 पहाड़ी संस्कृति में पैरों में पहना जाने वाला चांदी का कड #Shorts / ✅ Audit pass (33 jaanch) / ⏰ Jawab na mila to 09:30 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-04 23:30 🤖 🎬 Pahadi Hisaab: nayi video ban rahi hai (roz ka schedule, sawal-slot: jaancha hua puzzle/GK)
+- 2026-12-04 22:04 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 455 URL | Bing ki ginti 447 canary ✅
+- 2026-12-04 21:56 🤖 🟢 🩺 AUTO-DOCTOR (04 Dec 21:56) - roz ki khud-jaanch + khud-sudhaar /  / 🔧 KHUD THEEK KIYA: / • /jawab par naya jawab atka tha → jawab website: ✅ 4 file VM par chadh gayi (audit paas). GitHub copy ✅. 1 minute mein bot khud deploy karega (aur ZIP aayi to uske baad). / • Website badlaav live nahi tha → deploy: ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing /  / ✅ Theek: Website + sitemap (455 URL), Bing sitemap: live 455 URL | Bing ki ginti 447, Google index jaanch (2026-12-04), Threads login, Owner-mode, Disk 10%, Video line, Comment jawab
+- 2026-12-04 21:55 🤖 🛡 MASTER AUDIT (04 Dec 21:55): 1 baat (9 niyam jaanche) / • [Bot ke har sandesh mein POORA link (https://...), adhoora '/slug' ya kata hua nahi] /    1 sandesh mein adhoora page link (jaise '/login') /    → Claude ko ye sandesh bhejein - code mein poora link
+- 2026-12-04 21:50 🤖 🌐 WEBSITE TRAFFIC (GA4, asli log) / • Aaj (2026-12-04, abhi tak - adhoora): 29 log / • Kal (poora): 50 log / • Pichhle 7 din: 258 | usse pehle 7 din: 374 (-32%) / • 👥 FB GROUP link se: aaj 0 | 7 din 0 / • Aaj kahan se: Facebook 18, Threads 5, LinkedIn 3, Seedha 1, Anjaan 1, Bing 1 / (GA4 1-2 ghante der se ginta hai; 'kal' wala number pakka.)
+- 2026-12-04 21:39 🤖 🟢 📤 Labh Lo Deals: ऐसी कौन सी चीज़ है जिसके पास गर्दन है पर सिर नहीं? #Shorts / ✅ youtube: https://youtu.be/6TfHwUJL644 / ✅ facebook: https://www.facebook.com/reel/1323101013293418 / ✅ instagram: https://www.instagram.com/reel/DgiFagXtgkN/ / ✅ threads: https://www.threads.com/@***/post/DgiFkGTkVTP / ✅ telegram: https://t.me/sabhisaab/423 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, IG story / ✅ answer: jawab Telegram + website (kod #8996) / pinterest: ⏸ Pinterest ki aaj ki surakshit seema (12 pin) poori - kal phir (Pinterest spam niyam ke andar) / dailymotion: ⏸ aaj ki Dailymotion seema (3) poori - baaki video sirf baaki platform par / 🔗 Website: https://sabhisaab.com/jawab#c8996
+- 2026-12-04 21:30 🤖 🟢 📊 Aaj ka haal (v3.9.8) / ⬆️ Upload: 9/10 / • Pahadi Hisaab: waiting Pehle demo, phir paisa | Rate card / pri / • Pahadi Hisaab: waiting पहले डेमो, फिर पैसा | Chhota CRM (lead,  / • Pahadi Hisaab: waiting कोई भी डिजिटल काम — हो जाएगा | मोबाइल /  / • Pahadi Hisaab: waiting कोई भी डिजिटल काम — हो जाएगा | अपना कैलक / • Suno Natak: waiting कोई भी डिजिटल काम — हो जाएगा | ऑनलाइन फ़ / • Suno Natak: waiting कोई भी डिजिटल काम — हो जाएगा | WhatsApp  / • Sab Hisaab Money: waiting कोई भी डिजिटल काम — हो जाएगा | मोबाइल /  / • Labh Lo Deals: waiting कोई भी डिजिटल काम — हो जाएगा | फोटो-साइन / • Suno Natak: waiting कोई भी डिजिटल काम — हो जाएगा | बुकिंग पे / • Sab Hisaab Money: waiting कोई भी डिजिटल काम — हो जाएगा | डोमेन + ह / • Sab Hisaab Money: waiting कोई भी डिजिटल काम — हो जाएगा | LinkedIn  / • Suno Natak: waiting कोई भी डिजिटल काम — हो जाएगा | Question  / • Pahadi Hisaab: waiting कोई भी डिजिटल काम — हो जाएगा | Digital s / • Pahadi Hisaab: waiting कोई भी डिजिटल काम — हो जाएगा | Student m / • Pahadi Hisaab: waiting कोई भी डिजिटल काम — हो जाएगा | Mutual fu / • Suno Natak: waiting कोई भी डिजिटल काम — हो जाएगा | पोस्टर /  / • Suno Natak: waiting कोई भी डिजिटल काम — हो जाएगा | Instagram / • Labh Lo Deals: approved ऐसी कौन सी चीज़ है जिसके पास गर्दन है पर / • Suno Natak: posted 100 को 0.5 से भाग देने पर उत्तर क्या मिल https://youtu.be/ZXkQLQXxhnE / • Suno Natak: posted 100 वाट का बल्ब यदि 100 घंटे लगातार चले, https://youtu.be/WvzBqiOMEWQ / • Labh Lo Deals: posted Sale का असली हिसाब | 12 Discount Maths P https://youtu.be/lIxnjZDY7ow / ⏰ R
+- 2026-12-04 21:10 🤖 🟢 ⏰ dea54851: YouTube par 21:30 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-04 21:10 🤖 🟢 🤖 dea54851: aapka jawab nahi aaya, 3 audit paas hain - Thumb 2 se 21:30 par jayegi.
+- 2026-12-04 21:08 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 455 URL | Bing ki ginti 447 canary ✅
+- 2026-12-04 21:05 🤖 📊 WEBSITE TRAFFIC (sab raaste: Google, Bing, Pinterest, video link, seedha) / • Pichhle 15 din ka roz ausat: 46.3 log, 49 page / • Kal: 50 log, 53 page → ausat se ➖ +8% / • Aaj (abhi tak): 22 log, 24 page
+- 2026-12-04 21:00 🤖 📌 Story link-sticker yaad (Instagram API nahi deta - aap khud lagayein; reel ke baad Story → Link sticker): / #3189 (Pahadi Hisaab): https://sabhisaab.com/jawab#c3189 / #8235 (Sab Hisaab Money): https://sabhisaab.com/jawab#c8235 / #8520 (Suno Natak): https://sabhisaab.com/jawab#c8520 / #7671 (Labh Lo Deals): https://sabhisaab.com/jawab#c7671 / #2637 (Pahadi Hisaab): https://sabhisaab.com/jawab#c2637 / #3959 (Suno Natak): https://sabhisaab.com/jawab#c3959 / #8068 (Sab Hisaab Money): https://sabhisaab.com/jawab#c8068
+- 2026-12-04 20:59 🤖 🟢 🌐 /jawab par naya jawab (8068) abhi live nahi dikha - bot ne khud dobara bheja (aapka koi kaam nahi). 'jawab haal' se dekh sakte hain.
+- 2026-12-04 20:39 🤖 🟢 📤 Sab Hisaab Money: 6 : 42 :: 5 : ? #8068 #Shorts / ✅ youtube: https://youtu.be/b4Hc_gICyY4 / ✅ facebook: https://www.facebook.com/reel/29706854452272250 / ✅ instagram: https://www.instagram.com/reel/Dgh-i0qMxU7/ / ✅ threads: https://www.threads.com/@***/post/Dgh-rPuCBLy / ✅ telegram: https://t.me/sabhisaab/422 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, IG story / ✅ answer: jawab Telegram + website (kod #8068) / pinterest: ⏸ Pinterest ki aaj ki surakshit seema (12 pin) poori - kal phir (Pinterest spam niyam ke andar) / dailymotion: ⏸ aaj ki Dailymotion seema (3) poori - baaki video sirf baaki platform par / 🔗 Website: https://sabhisaab.com/jawab#c8068
+- 2026-12-04 20:25 🤖 🌐 WEBSITE TRAFFIC (GA4, asli log) / • Aaj (2026-12-04, abhi tak - adhoora): 20 log / • Kal (poora): 50 log / • Pichhle 7 din: 249 | usse pehle 7 din: 374 (-34%) / • 👥 FB GROUP link se: aaj 0 | 7 din 0 / • Aaj kahan se: Facebook 11, Threads 4, LinkedIn 2, Seedha 1, Anjaan 1, Bing 1 / (GA4 1-2 ghante der se ginta hai; 'kal' wala number pakka.)
+- 2026-12-04 20:24 🤖 <b>🌐 WEBSITE PAR LOG - KAHAN SE (GA4 asli, log = activeUsers)</b> / <pre>Kahan se    Aaj  Kal  7din / -------------------------- / Facebook     11   40   197 / LinkedIn      2    5    19 / Threads       4    1    13 / Seedha        1    3    11 / Baaki         0    0     4 / Instagram     0    1     2 / Anjaan        1    0     1 / Bing          1    0     1 / Google        0    0     1 / -------------------------- / KUL (asli)   20   50   249</pre> / <b>Brand-wise (7 din)</b> / <pre>7 din       Pah  Mon Deal Suno Baaki / ------------------------------------ / Facebook     37   34   48   25   53 / LinkedIn      0    5    5    0    9 / Threads       0    1    4    0    8 / Seedha        0    0    0    0   11 / Baaki         0    0    0    0    4 / Instagram     0    0    0    0    2 / Anjaan        0    0    0    0    1 / Bing          0    0    0    0    1 / Google        0    0    0    0    1</pre> / Brand = hamare link ka utm (Pah=Pahadi, Mon=Money, Deal=Labh Lo Deals, Suno=Suno Natak; Baaki = bina brand wala link - Uttarakhand/tool page ka link, Google search, seedha). Ek aadmi do raaste se aaye to dono mein ginta hai, isliye KUL (asli) alag hai. GA4 1-2 ghante der se ginta hai - 'Kal' pakka.
+- 2026-12-04 20:24 🤖 🔎 Google Analytics se asli ginti (aaj, kal, 7 din) la raha hoon...
+- 2026-12-04 20:24 👤 Link se traffic
+- 2026-12-04 20:10 🤖 🟢 ⏰ monde3b4: YouTube par 20:30 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-04 20:10 🤖 🟢 🤖 monde3b4: aapka jawab nahi aaya, 3 audit paas hain - Thumb 1 se 20:30 par jayegi.
+- 2026-12-04 19:59 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 455 URL | Bing ki ginti 447 canary ✅
+- 2026-12-04 19:51 🤖 🟢 🩺 AUTO-DOCTOR (04 Dec 19:51) - roz ki khud-jaanch + khud-sudhaar /  / 🔧 KHUD THEEK KIYA: / • Website badlaav live nahi tha → deploy: ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing /  / 🤖 BOT KHUD KAR RAHA (aapka kuch nahi): / • /jawab audit mein ruka - bot har 30 min khud dobara chadhata hai; 3 baar fail = ESCALATE (Claude). Wajah: jawab website: ℹ️ Ye ZIP pehle se lagi hui hai - iski koi file website ki abhi ki file se alag nahi. Kuch nahi badla, dobara bhejne ki zaroorat nahi. /  / ✅ Theek: Website + sitemap (455 URL), Bing sitemap: live 455 URL | Bing ki ginti 447, Google index jaanch (2026-12-04), Threads login, Owner-mode, Disk 10%, Video line, Comment jawab, Kaam line
+- 2026-12-04 19:43 🤖 🟢 📤 Suno Natak: 100 को 0.5 से भाग देने पर उत्तर क्या मिलेगा? #Shorts / ✅ youtube: https://youtu.be/ZXkQLQXxhnE / ✅ facebook: https://www.facebook.com/reel/1509230574450710 / ✅ instagram: https://www.instagram.com/reel/Dgh4IbGAvGT/ / ✅ threads: https://www.threads.com/@***/post/Dgh4MTWCtlB / ✅ telegram: https://t.me/sabhisaab/419 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, IG story / ✅ answer: jawab Telegram + website (kod #3959) / pinterest: ⏸ Pinterest ki aaj ki surakshit seema (12 pin) poori - kal phir (Pinterest spam niyam ke andar) / dailymotion: ⏸ aaj ki Dailymotion seema (3) poori - baaki video sirf baaki platform par / 🔗 Website: https://sabhisaab.com/jawab#c3959
+- 2026-12-04 19:15 🤖 🔎 Quora par ye sawal khojein (ya naya poochhein): Almora ki khatauni online kaise nikalein? /  / — JAWAB (copy) — / bhulekh.uk.gov.in par Public ROR chunein, phir zila Almora, tehsil, gaon aur khasra/khata/naam se search karein. /  / पूरा हिसाब / कैलकुलेटर (Almora Sarkari Seva: Bhulekh, Praman Patra): https://sabhisaab.com/almora-sarkari-seva?utm_source=quora&utm_medium=share&utm_campaign=answer /  / 💡 Upar apne shabdon mein 1 line jod dein (jaise apna anubhav) - Quora aise jawab zyada dikhata hai.
+- 2026-12-04 19:15 🤖 ❓ QUORA - is link par sawal dhoondho (na mile to yahi sawal khud poochho, phir jawab do): / https://www.quora.com/search?q=Almora%20ki%20khatauni%20online%20kaise%20nikalein%3F
+- 2026-12-04 19:15 🤖 🧠 एक दर्जन सेब का मूल्य ₹120 है, तो 3 सेब का मूल्य कितना होगा? / A) ₹60  B) ₹30  C) ₹20  D) ₹40 / 👇 सही जवाब: https://sabhisaab.com/jawab?utm_source=facebook_group&utm_campaign=deals&utm_content=c7671#c7671 / 🤔 पहले खुद सोचिए, फिर जवाब देखिए
+- 2026-12-04 19:15 🤖 👥 DUSRE KE FACEBOOK GROUP (GK / exam / pahadi groups - aap member ho, admin nahi). Facebook niyam: din mein 2-3 group se zyada nahi, ek hi text ek saath sab group mein nahi, group ke 'Rules' padhein; jahan link mana ho wahan link hata kar 'jawab comment mein' likhein. Admin manzoori maange to intezaar karein - baar-baar post = spam.
+- 2026-12-04 19:15 🤖 🏔️ Almora Sarkari Seva: Bhulekh, Praman Patra /  / Almora mein sarkari seva: Kosi — Bhulekh khatauni, praman patra, Apuni Sarkar, UCC aur helpline. /  / ✔️ Bhulekh Uttarakhand: Almora ki Khatauni Online Kaise Dekhein / ✔️ Almora mein E-District / Apuni Sarkar Sevayein / ✔️ Almora mein Bijli (UPCL) aur Solar Subsidy /  / 🔗 Link bio mein - Sab Hisaab / #Uttarakhand #Hindi
+- 2026-12-04 19:15 🤖 📸 INSTAGRAM / MOJ / SHARECHAT - wahi banner + ye chhota text (yahan caption ka link click nahi hota)
+- 2026-12-04 19:15 🤖 🏔️ Almora Sarkari Seva: Bhulekh, Praman Patra /  / Almora mein sarkari seva: Kosi — Bhulekh khatauni, praman patra, Apuni Sarkar, UCC aur helpline. /  / Is page par: / ✔️ Bhulekh Uttarakhand: Almora ki Khatauni Online Kaise Dekhein / ✔️ Almora mein E-District / Apuni Sarkar Sevayein / ✔️ Almora mein Bijli (UPCL) aur Solar Subsidy / ✔️ Almora: Paani ki Supply (Jal Sansthan / Jal Nigam) aur Har Ghar Jal / ✔️ Almora mein Ration Card, NFSA aur Mandi Bhav /  / Poori jaankari (free, bina login): https://sabhisaab.com/almora-sarkari-seva?utm_source=fbgroup&utm_medium=social&utm_campaign=group_uk /  / Kaam ka laga to save rakhiye - zaroorat par kaam aayega 🙏 / #Uttarakhand #PahadiJankari #Hindi
+- 2026-12-04 19:15 🤖 👥 FACEBOOK GROUP / WHATSAPP / THREADS - upar wali BANNER photo lagao, phir ye text (link click hota hai)
+- 2026-12-04 19:15 🤖 🧠 आज का सवाल /  / गढ़वाली में 'बाटू' शब्द का सही हिंदी अर्थ क्या है? /  / A) पानी / B) रास्ता / C) पहाड़ / D) घर /  / 👇 सही जवाब + तरीका: / https://sabhisaab.com/jawab?utm_source=whatsapp_status&utm_medium=answer&utm_campaign=pahadi&utm_content=c2637#c2637
+- 2026-12-04 19:15 🤖 📱 WHATSAPP STATUS (lamba dabao → Copy → Status par paste; saath mein aaj ki video ka screenshot lagayein)
+- 2026-12-04 19:15 🤖 🧰 AAJ KI SHARE KIT - 5 minute. Har sandesh alag hai: lamba dabao → Copy → wahan paste.
+- 2026-12-04 19:10 🤖 🟢 ⏰ sun3aedb: YouTube par 19:30 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-04 19:10 🤖 🟢 🤖 sun3aedb: aapka jawab nahi aaya, 3 audit paas hain - Thumb 1 se 19:30 par jayegi.
+- 2026-12-04 18:45 🤖 📣 Aaj ka Uttarakhand page share: https://sabhisaab.com/almora-gk-exam-career → FB, Threads, Telegram
+- 2026-12-04 18:38 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 455 URL | Bing ki ginti 447 canary ✅
+- 2026-12-04 18:30 🤖 💼 LinkedIn shaam ki post (free tool) gayi ✅ / https://www.linkedin.com/feed/update/urn:li:share:7534602419125637120/
+- 2026-12-04 18:29 🤖 🟢 🌐 /jawab par naya jawab (2637) abhi live nahi dikha - bot ne khud dobara bheja (aapka koi kaam nahi). 'jawab haal' se dekh sakte hain.
+- 2026-12-04 18:09 🤖 🟢 📤 Pahadi Hisaab: गढ़वाली में 'बाटू' शब्द का सही हिंदी अर्थ क्या है? #Shorts / ✅ youtube: https://youtu.be/oSPgQ97R7LU / ✅ facebook: https://www.facebook.com/reel/1708832027486333 / ✅ instagram: https://www.instagram.com/reel/DghtYA2haTi/ / ✅ threads: https://www.threads.com/@***/post/Dghtd-akdDm / ✅ telegram: https://t.me/sabhisaab/417 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, IG story / ✅ answer: jawab Telegram + website (kod #2637) / pinterest: ⏸ Pinterest ki aaj ki surakshit seema (12 pin) poori - kal phir (Pinterest spam niyam ke andar) / dailymotion: ⏸ aaj ki Dailymotion seema (3) poori - baaki video sirf baaki platform par / 🔗 Website: https://sabhisaab.com/jawab#c2637
+- 2026-12-04 17:40 🤖 🟢 ⏰ pahb6d20: YouTube par 18:00 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-04 17:40 🤖 🟢 🤖 pahb6d20: aapka jawab nahi aaya, 3 audit paas hain - Thumb 1 se 18:00 par jayegi.
+- 2026-12-04 16:38 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 455 URL | Bing ki ginti 447 canary ✅
+- 2026-12-04 16:29 🤖 🟢 🌐 /jawab par naya jawab (7671) abhi live nahi dikha - bot ne khud dobara bheja (aapka koi kaam nahi). 'jawab haal' se dekh sakte hain.
+- 2026-12-04 16:09 🤖 🟢 📤 Labh Lo Deals: एक दर्जन सेब का मूल्य ₹120 है, तो 3 सेब का मूल्य कितना ह #Shorts / ✅ youtube: https://youtu.be/6ApT-Ga4WiU / ✅ facebook: https://www.facebook.com/reel/1713108177107330 / ✅ instagram: https://www.instagram.com/reel/DghfpHPhQ8M/ / ✅ threads: https://www.threads.com/@***/post/Dghfvb5ERrL / ✅ telegram: https://t.me/sabhisaab/416 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, FB photo-post https://www.facebook.com/105600018126184_1846235457507510, IG story / ✅ answer: jawab Telegram + website (kod #7671) / pinterest: ⏸ Pinterest ki aaj ki surakshit seema (12 pin) poori - kal phir (Pinterest spam niyam ke andar) / dailymotion: ⏸ aaj ki Dailymotion seema (3) poori - baaki video sirf baaki platform par / 🔗 Website: https://sabhisaab.com/jawab#c7671
+- 2026-12-04 15:40 🤖 🟢 ⏰ dea74d3d: YouTube par 16:00 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-04 15:40 🤖 🟢 🤖 dea74d3d: aapka jawab nahi aaya, 3 audit paas hain - Thumb 1 se 16:00 par jayegi.
+- 2026-12-04 14:36 🤖 📡 Telegram ka raasta badla: ab 'Cloudflare relay' se baat ho rahi hai (seedha raasta band mila).
+- 2026-12-04 13:57 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 455 URL | Bing ki ginti 447 canary ✅
+- 2026-12-04 13:49 🤖 🟢 🩺 AUTO-DOCTOR (04 Dec 13:49) - roz ki khud-jaanch + khud-sudhaar /  / 🔧 KHUD THEEK KIYA: / • Website badlaav live nahi tha → deploy: ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing /  / ✅ Theek: Website + sitemap (455 URL), /jawab, Bing sitemap: live 455 URL | Bing ki ginti 447, Google index jaanch (2026-12-04), Threads login, Owner-mode, Disk 10%, Video line, Comment jawab, Kaam line
+- 2026-12-04 13:40 🤖 🟢 📤 Suno Natak: 100 वाट का बल्ब यदि 100 घंटे लगातार चले, तो बिजली बिल मे #Shorts / ✅ youtube: https://youtu.be/WvzBqiOMEWQ / ✅ facebook: https://www.facebook.com/reel/926930167081239 / ✅ instagram: https://www.instagram.com/reel/DghOeXzhmbe/ / ✅ threads: https://www.threads.com/@***/post/DghOodWkZUv / ✅ pinterest: https://www.pinterest.com/pin/237916792812087235/ / ✅ telegram: https://t.me/sabhisaab/415 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, FB photo-post https://www.facebook.com/1309806728893856_122117152557537412, IG story / ✅ answer: jawab Telegram + website (kod #8520) / dailymotion: ⏸ aaj ki Dailymotion seema (3) poori - baaki video sirf baaki platform par / 🔗 Website: https://sabhisaab.com/jawab#c8520
+- 2026-12-04 13:10 🤖 🟢 ⏰ sun6c401: YouTube par 13:30 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-04 13:10 🤖 🟢 🤖 sun6c401: aapka jawab nahi aaya, 3 audit paas hain - Thumb 3 se 13:30 par jayegi.
+- 2026-12-04 12:49 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 455 URL | Bing ki ginti 447 canary ✅
+- 2026-12-04 12:40 🤖 🟢 📤 Sab Hisaab Money: ₹12,000 का लोन यदि ₹1,100 की 12 मासिक किस्तों (EMI) में  #Shorts / ✅ youtube: https://youtu.be/LWHyFDWretY / ✅ facebook: https://www.facebook.com/reel/1186335873816304 / ✅ instagram: https://www.instagram.com/reel/DghHoKHMiwE/ / ✅ threads: https://www.threads.com/@***/post/DghHsDKERw2 / ✅ pinterest: https://www.pinterest.com/pin/237916792812086481/ / ✅ dailymotion: https://www.dailymotion.com/video/xc28hni / ✅ telegram: https://t.me/sabhisaab/414 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, IG story / ✅ answer: jawab Telegram + website (kod #8235) / 🔗 Website: https://sabhisaab.com/jawab#c8235
+- 2026-12-04 12:10 🤖 🟢 ⏰ mon3d9b4: YouTube par 12:30 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-04 12:10 🤖 🟢 🤖 mon3d9b4: aapka jawab nahi aaya, 3 audit paas hain - Thumb 3 se 12:30 par jayegi.
+- 2026-12-04 11:45 🤖 🔎 <b>GOOGLE INDEXING - aaj Request karne wale (12 page) - jo SACH MEIN index nahi</b> / 📊 Kul page (sitemap): <b>455</b> | Google index ✅ <b>436</b> | baaki ⏳ <b>19</b> / Har page: sitemap mein ✅ | live ✅ | Google se abhi-abhi taaza jaancha - index NAHI. Jo index ho chuke wo yahan kabhi nahi. / Google roz ~10 Request leta hai: upar se 10 aaj, baaki kal (yahi suchi kal chhoti hoke aayegi). /  / 1. <code>https://sabhisaab.com/tehri-garhwal-sarkari-seva</code> /     <i>naya page</i> / 2. <code>https://sabhisaab.com/stories/money-quiz-2026-w49</code> /     <i>naya page</i> / 3. <code>https://sabhisaab.com/stories/sunonatak-quiz-2026-w46</code> /     <i>index se nikla - Google aaya, index nahi kiya</i> / 4. <code>https://sabhisaab.com/random-number-generator</code> /     <i>Google ko pata hi nahi</i> / 5. <code>https://sabhisaab.com/stopwatch-online</code> /     <i>Google ko pata hi nahi</i> / 6. <code>https://sabhisaab.com/services-demo</code> /     <i>Google ko pata hi nahi</i> / 7. <code>https://sabhisaab.com/delivery-date-calculator</code> /     <i>Google ne dekha, index nahi kiya</i> / 8. <code>https://sabhisaab.com/fire-number-calculator</code> /     <i>Google ne dekha, index nahi kiya</i> / 9. <code>https://sabhisaab.com/number-system-converter</code> /     <i>Google ne dekha, index nahi kiya</i> / 10. <code>https://sabhisaab.com/notice-period-buyout-calculator</code> /     <i>Google ne dekha, index nahi kiya</i> / 11. <code>https://sabhisaab.com/services-list</code> /     <i>Google ne dekha, index nahi kiya</i> / 12. <code>ht
+- 2026-12-04 09:57 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 455 URL | Bing ki ginti 447 canary ✅
+- 2026-12-04 09:48 🤖 🟢 🩺 AUTO-DOCTOR (04 Dec 09:48) - roz ki khud-jaanch + khud-sudhaar /  / 🔧 KHUD THEEK KIYA: / • Website badlaav live nahi tha → deploy: ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing /  / ✅ Theek: Website + sitemap (455 URL), /jawab, Bing sitemap: live 455 URL | Bing ki ginti 447, Google index jaanch (2026-12-04), Threads login, Owner-mode, Disk 10%, Video line, Comment jawab, Kaam line
+- 2026-12-04 09:39 🤖 🟢 📤 Pahadi Hisaab: उत्तराखंड की पारंपरिक लोक चित्रकला को क्या कहते हैं? #Shorts / ✅ youtube: https://youtu.be/LbqUJ6ehcA8 / ✅ facebook: https://www.facebook.com/reel/1135447049127859 / ✅ instagram: https://www.instagram.com/reel/DggzAsPTCWr/ / ✅ threads: https://www.threads.com/@***/post/DggzEfeipf2 / ✅ pinterest: https://www.pinterest.com/pin/237916792812084676/ / ✅ dailymotion: https://www.dailymotion.com/video/xc27k42 / ✅ telegram: https://t.me/sabhisaab/413 / ✅ playlist: ✓ playlist mein juda / ✅ story: FB story, IG story / ✅ answer: jawab Telegram + website (kod #3189) / 🔗 Website: https://sabhisaab.com/jawab#c3189
+- 2026-12-04 09:15 🤖 🟢 💼 ✅ LinkedIn (Sab Hisaab Page) par post bani - sawal #6525 (Sab Hisaab Money) / https://www.linkedin.com/feed/update/urn:li:share:7534462758063550464/
+- 2026-12-04 09:10 🤖 🟢 ⏰ pah7efcd: YouTube par 09:30 ke liye schedule ho gayi (theek samay par public). Baaki platform bhi isi samay.
+- 2026-12-04 09:10 🤖 🟢 🤖 pah7efcd: aapka jawab nahi aaya, 3 audit paas hain - Thumb 3 se 09:30 par jayegi.
+- 2026-12-04 08:30 🤖 🟢 📰 Aaj ki kaam ki khabar (source ke saath, aapki manzoori se): / • Sab Hisaab Money: दिसंबर से SBI, Axis, HDFC और ICICI ने क्रेडिट कार्ड के शुल्क और लाभ से जुड़े नियमों में बदलाव किया है। अपने कार्ड की नई शर्तें जरूर जांच लें। source: Jagran Josh /   https://news.google.com/rss/articles/CBMijAJBVV95cUxNdHNJNkRDWkV3N25yRXhpWEVTSERKZVRQYkc2a296ZElMNXRNcEg0NV9pbXEyeUFqNkdVWEdMTk5RQ2tWWW80V0habG5QM2txWWs4T01MUUFTcWlQRTIzZy1wY3VPY0I4VlVSUFUxUkotQ2p1a3k1aGdBX3BJWVdyWkhXS2Q5andmY1FJZUM4SVl4ekRGZzhoN0RTYlZJWldqRGNfZXFIb3VFU0p1aXk4UlZWalRzclhxVnRYRkhqTWRoMW9KZGFFUE93bnBvTzJPTjNtanVvV3JJNm5kbzFmMVZVNWExVklMTGh0YTRjR0Z0Y0xZUzJLaXMwdHUyOVNoTmJxd0dvMlJKemVV0gGTAkFVX3lxTE1ZbkR4RmlRNmdmenFIZnh2X08xVWJyaXhVNE41VWpJNXdzV0Y4aF9POVp1aWFNR04xdHZ5RXlZNkE3VjFwbUd3emY3eDNZQ2lwTGdSNDNDaXpWMnViOTg4Tzc5OWRFRkxuRW1lV3prNWdrY3FVdkR5VzN0YUMxcnM2bmtnYm1nNGxPZ29HVVVtTkJXaS1WSUoxal9TN180cDVMd3hMSzZYR3J4RkNxUjA4d0JoT3h5aUJjZWZCM1BJaFh4WHpJSmxFaUFzV19McHZrTzBpYkxockZWS19RbEVvRnBDcUM4U2JxeVBpN1ZxSnhjazd2WHJfRExBTVo2MHY4VWRJSE9JLUs0eVlxTzFoT2Jr?oc=5 / • Pahadi Hisaab: उत्तराखंड में अब सरकारी संपत्तियों के निर्माण के साथ ही उनके रखरखाव पर भी ध्यान देने के लिए लाइफटाइम मैनेजमेंट प्लान बनाया जाएगा। source: Dainik Bhaskar /   https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYVRocWwydUZRbnRIVGo0aTk1V0E0b1otQ2xMa1hFRTBHOERuaUxOSWRDWWF1TGwzNENQRXFmS1ZmQVM4M3BmMDZZZW9iSUtEZ1ZPYkd0elFnbVI4dUhvOFBiMjdZVXh5Sl9RZEFrVzFfLS1IcEJCaV93Y0kxam9adW9MbDdGX0t0bHg4dHZ5Vl95YkVjWUpSam5SazdKM1ZRaUVFLU05NTU3X2ZYeldqUlRuSkVYejA4a0RuZEZGTE42
+- 2026-12-04 08:00 🤖 🅱️ BING - roz ki report (Google report ke saath) / • Bing index mein (Bing ki ginti): 125 (+8 pichhli baar se) / • Kal Bing ne crawl kiye: 12 | crawl error: 0 / • 🗺 Bing sitemap: live 455 URL | Bing ki ginti 447 / • Site ke page: 439 | Bing search mein dikh chuke (pakka index): 17 / • Bing ne crawl kiye: 61 | kabhi crawl nahi: 370 | jaanch baaki: 8 / • Bing search (14 din, Bing hafte-wari deta hai): 18 baar dikha, 3 click / • Aaj 06:40 Bing ko bheje: 34 (quota 100, hamari seema 50) - naya Uttarakhand page (queue): 8, Google index nahi: 1, Bing ne kabhi crawl nahi kiya: 19, crawl hua, Bing index ka saboot nahi: 6 / • Kul Bing API se bheje: 429 alag page (ek page 14/30 din mein ek baar) / • Bing ne kya bola (2026-12-04): ✅ manzoor (HTTP 200) - 34 URL / • 🏔️ Uttarakhand: kul 264 | live 168 | Bing ko bheje 160 | Bing search mein dikhe 0 | live par index ka saboot nahi 168 | queue mein baaki 96 / 🔎 Google index (Uttarakhand): 160/168 live page index mein | Google ne jaanche 160 / 🔎 Poori website: 436/447 URL index mein /    Index se nikle (abhi tak wapas nahi) 2: *** uttarakhand-yatra-planner /    Har page ki wajah: '🩺 Website doctor' / 📈 Google search (28 din): 85 Uttarakhand page dikhe, 234 baar dikhe, 4 click /    Sabse zyada: /    • https://sabhisaab.com/haridwar-uttarakhand - 13 baar dikha /    • https://sabhisaab.com/haridwar-zila-prashasan - 11 baar dikha /    • https://sabhisaab.com/uttarakhand - 10 baar dikha / • Abhi Bing index ka saboot nahi: 422 page - bot roz quota ka aadha (max 50) baari se bhejta hai (peh
+- 2026-12-04 07:30 🤖 🟢 🗓 2026-12-04 | शुक्रवार | मार्गशीर्ष कृष्ण पक्ष एकादशी | Vikram Samvat 2083 / 📅 2026-12-04 ke pakke khaas din: / • मार्गशीर्ष कृष्ण एकादशी (hindu) /    ⚠️ पंचांग के अनुसार कुछ जगह यह एक दिन आगे-पीछे मनाया जाता है।
+- 2026-12-04 07:12 🤖 🏔️ Aaj 8 naya page LIVE (Uttarakhand) - live sitemap mein pakka ✅: / 1. https://sabhisaab.com/haridwar-sarkari-seva / 2. https://sabhisaab.com/rudraprayag-sarkari-seva / 3. https://sabhisaab.com/chamoli-sarkari-seva / 4. https://sabhisaab.com/uttarkashi-sarkari-seva / 5. https://sabhisaab.com/almora-sarkari-seva / 6. https://sabhisaab.com/tehri-garhwal-sarkari-seva / 7. https://sabhisaab.com/pauri-garhwal-sarkari-seva / 8. https://sabhisaab.com/pithoragarh-sarkari-seva /  / 👉 Google 'Request indexing' ke link aaj 11:40 ki ek hi suchi '🔎 GOOGLE INDEXING' mein (sabse upar). Abhi kuch nahi karna. / Bing + IndexNow + Google sitemap: bot ne khud bhej diya. /  / Baaki 96 page, roz 8 = ~12 din. 'queue haal' se poora haal.
+- 2026-12-04 07:09 🤖 ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: 8 badle URL bheje ✅ 🗺 Bing sitemap: live 455 URL | Bing ki ginti 447 canary ✅
+- 2026-12-04 07:09 🤖 🟡 DHYAN 🌐 Website mein badlaav pakda: / 🆕 Naye page (video topic mein apne aap): /almora-sarkari-seva, /chamoli-sarkari-seva, /haridwar-sarkari-seva, /pauri-garhwal-sarkari-seva, /pithoragarh-sarkari-seva, /rudraprayag-sarkari-seva, /tehri-garhwal-sarkari-seva, /uttarkashi-sarkari-seva
+- 2026-12-04 07:01 🤖 🟢 🙏 Auto story/post: मार्गशीर्ष कृष्ण एकादशी -> Pahadi Hisaab FB FB story, IG IG story, Telegram
+- 2026-12-04 06:00 🤖 🟢 Subah ki jaanch: sab theek (website, privacy policy, logins, Gemini, disk).
+- 2026-12-04 04:22 🤖 🌐 WEBSITE TRAFFIC (GA4, asli log) / • Aaj (2026-12-04, abhi tak - adhoora): 0 log / • Kal (poora): 50 log / • Pichhle 7 din: 229 | usse pehle 7 din: 374 (-39%) / • 👥 FB GROUP link se: aaj 0 | 7 din 0 / (GA4 1-2 ghante der se ginta hai; 'kal' wala number pakka.)
+- 2026-12-04 04:22 🤖 <b>🌐 WEBSITE PAR LOG - KAHAN SE (GA4 asli, log = activeUsers)</b> / <pre>Kahan se    Aaj  Kal  7din / -------------------------- / Facebook      0   40   186 / LinkedIn      0    5    17 / Seedha        0    3    10 / Threads       0    1     9 / Baaki         0    0     4 / Instagram     0    1     2 / Google        0    0     1 / -------------------------- / KUL (asli)    0   50   229</pre> / <b>Brand-wise (7 din)</b> / <pre>7 din       Pah  Mon Deal Suno Baaki / ------------------------------------ / Facebook     36   30   45   23   52 / LinkedIn      0    4    5    0    8 / Seedha        0    0    0    0   10 / Threads       0    1    0    0    8 / Baaki         0    0    0    0    4 / Instagram     0    0    0    0    2 / Google        0    0    0    0    1</pre> / Brand = hamare link ka utm (Pah=Pahadi, Mon=Money, Deal=Labh Lo Deals, Suno=Suno Natak; Baaki = bina brand wala link - Uttarakhand/tool page ka link, Google search, seedha). Ek aadmi do raaste se aaye to dono mein ginta hai, isliye KUL (asli) alag hai. GA4 1-2 ghante der se ginta hai - 'Kal' pakka.
+- 2026-12-04 04:22 🤖 🔎 Google Analytics se asli ginti (aaj, kal, 7 din) la raha hoon...
+- 2026-12-04 04:22 👤 Link se traffic
+- 2026-12-04 02:45 🤖 🎬 Dailymotion: dea4a4ed ab chali gayi (dobara koshish 1) ✅ https://www.dailymotion.com/video/xc25j7a
+- 2026-12-04 02:15 🤖 🟢 📤 Labh Lo Deals: Sale का असली हिसाब | 12 Discount Maths Puzzles with Answer | Hindi / ✅ youtube: https://youtu.be/lIxnjZDY7ow / ✅ facebook: lambi video: reel nahi (sirf Shorts reel bante hain) / ✅ instagram: lambi video: reel nahi / ✅ threads: https://www.threads.com/@***/post/DggBKaZkbnn / ✅ pinterest: https://www.pinterest.com/pin/237916792812080198/ / ✅ telegram: https://t.me/sabhisaab/411 / ✅ playlist: ✓ playlist mein juda / dailymotion: 🔁 Dailymotion se network toota - bot 30 min baad khud dobara bhejega / 🔗 Website: https://sabhisaab.com/discount-calculator
+- 2026-12-04 02:15 🤖 📲 WhatsApp channel ke liye (copy karke forward karein): /  / Sale का असली हिसाब | 12 Discount Maths Puzzles with Answer | Hindi /  / ▶️ https://youtu.be/lIxnjZDY7ow / 🌐 https://sabhisaab.com/discount-calculator?utm_source=whatsapp&utm_campaign=deals
+- 2026-12-04 02:15 🤖 🟡 DHYAN Manzoori chahiye / 🆔 dea4a4ed | Labh Lo Deals / 📝 Sale का असली हिसाब | 12 Discount Maths Puzzles with Answer | Hindi / ✅ Audit pass (24 jaanch) / ⏰ Jawab na mila to 02:00 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-04 02:14 🤖 🟢 🤖 dea4a4ed: aapka jawab nahi aaya, 3 audit paas hain - Thumb 3 se 02:00 par jayegi.
+- 2026-12-04 01:30 🤖 🎬 Labh Lo Deals: nayi LAMBI video (8-12 min, 30-60 min lagenge) ban rahi hai (hafte ki lambi video)
+- 2026-12-04 00:24 🤖 🧪 Deploy ke baad form jaanch: / ✅ Form ka raasta theek / ✅ website /api: 200 / ✅ seedha worker: 200 / ✅ worker → Telegram / Pichhle 7 din form ki koshish: selftest 30
+- 2026-12-04 00:19 🤖 🟢 🩺 AUTO-DOCTOR (04 Dec 00:19) - roz ki khud-jaanch + khud-sudhaar /  / 🔧 KHUD THEEK KIYA: / • Bing sitemap: live 447 URL | Bing ki ginti 429 | ✅ Bing ko sitemap dobara bheja (auto-doctor) /  / ✅ Theek: Website + sitemap (447 URL), /jawab, Google index jaanch (2026-12-03), Threads login, Owner-mode, Disk 10%, Video line, Deploy, Comment jawab
+- 2026-12-04 00:19 🤖 🔧 Website ke form ka raasta (svc-cfg/api/gupt page) dobara likha. Deploy: ✅ Website LIVE (VM se seedha Cloudflare). Google sitemap ✅ IndexNow: kuch nahi bheja (seema/pehle bheja ja chuka) 🗺 Bing sitemap: live 447 URL | Bing ki ginti 429 | ✅ Bing ko sitemap dobara bheja (deploy ke baad) canary ✅
+- 2026-12-04 00:11 🤖 📊 Aaj ka services hisaab — 03-12-2026 / 👥 Naye customer: 0 / 📞 Baat: 0 · 🧾 Rate bheje: 0 · 👍 Haan: 0 · ❌ Mana: 0 / 💰 Sale (aaj mila): ₹0 (0 payment) / 📦 Kaam diya (deliver): 0 / 🗓 Is mahine: ₹0 · 0 kaam / 📒 Shuru se ab tak: ₹0 / 📂 Khule kaam: 0
+- 2026-12-04 00:11 🤖 🟡 DHYAN Manzoori chahiye / 🆔 sun6c401 | Suno Natak / 📝 100 वाट का बल्ब यदि 100 घंटे लगातार चले, तो बिजली बिल मे #Shorts / ✅ Audit pass (33 jaanch) / ⏰ Jawab na mila to 13:30 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-04 00:05 🤖 🎬 Suno Natak: nayi video ban rahi hai (roz ka schedule, sawal-slot: jaancha hua puzzle/GK)
+- 2026-12-04 00:05 🤖 🟡 DHYAN Manzoori chahiye / 🆔 sun3aedb | Suno Natak / 📝 100 को 0.5 से भाग देने पर उत्तर क्या मिलेगा? #Shorts / ✅ Audit pass (33 jaanch) / ⏰ Jawab na mila to 19:30 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-04 00:01 🤖 🎬 Suno Natak: nayi video ban rahi hai (roz ka schedule, sawal-slot: jaancha hua puzzle/GK)
+- 2026-12-04 00:01 🤖 🟡 DHYAN Manzoori chahiye / 🆔 dea74d3d | Labh Lo Deals / 📝 एक दर्जन सेब का मूल्य ₹120 है, तो 3 सेब का मूल्य कितना ह #Shorts / ✅ Audit pass (33 jaanch) / ⏰ Jawab na mila to 16:00 par Thumb 1 se apne aap upload. /  / Kaun sa thumbnail daalein?
+- 2026-12-03 22:12 👤 deep safai karo
+- 2026-12-03 22:11 👤 deep safai
+- 2026-12-03 22:06 👤 📖 Poora menu
+- 2026-12-03 21:59 👤 Link se traffic
+- 2026-12-03 18:01 👤 📥 Leads
+- 2026-12-03 05:05 👤 Link se traffic
+- 2026-12-02 20:02 👤 Link se traffic
+- 2026-12-02 16:33 👤 🩺 Sab theek?
+- 2026-12-02 11:26 👤 Indexing link
+- 2026-12-02 11:26 👤 Link se traffic
+- 2026-12-02 11:22 👤 Views
+- 2026-12-02 06:17 👤 Traffic link
+- 2026-12-02 06:17 👤 Indexing link
+- 2026-12-02 03:00 👤 Link se traffic
+- 2026-12-01 17:18 👤 GSC
+- 2026-12-01 17:18 👤 Link se traffic
+- 2026-12-01 08:21 👤 link se traffic
+- 2026-11-30 19:33 👤 📥 Leads
+- 2026-11-30 19:33 👤 Link se traffic
+- 2026-11-30 08:14 👤 📥 Leads
+- 2026-11-30 08:01 👤 📥 Leads
+- 2026-11-30 06:47 👤 Indexing link
+- 2026-11-30 05:27 👤 Link se traffic
+- 2026-11-30 02:39 👤 Link se traffic
+- 2026-11-30 01:53 👤 📥 Leads
+- 2026-11-30 01:53 👤 🧾 Services
+- 2026-11-29 18:13 👤 📥 Leads
+- 2026-11-29 17:42 👤 Indexing link
+- 2026-11-29 17:42 👤 Link se traffic
+- 2026-11-29 11:19 👤 Link se traffic
+- 2026-11-29 08:49 👤 indexing
+- 2026-11-29 08:24 👤 Link se traffic
+- 2026-11-29 07:05 👤 Indexing taaza
+- 2026-11-29 04:29 👤 Views
+- 2026-11-29 04:25 👤 Link se traffic
+- 2026-11-29 02:45 👤 Schedule change
+- 2026-11-28 19:13 👤 Ek video upload karo
+- 2026-11-28 18:13 👤 💬 Comment haal
+- 2026-11-28 17:37 👤 📥 Leads
+- 2026-11-28 17:37 👤 📥 Leads
+- 2026-11-28 17:36 👤 ⚙️ Channel setup
+- 2026-11-28 17:02 👤 🩺 Sab theek?
+- 2026-11-28 17:01 👤 Aaj total kitni video upload huyi hai
+- 2026-11-28 17:00 👤 Link se traffic
+- 2026-11-28 16:31 👤 📥 Leads
+- 2026-11-28 13:46 👤 📥 Leads
+- 2026-11-28 12:50 👤 traffic
+- 2026-11-28 06:43 👤 Bing indexing
+- 2026-11-28 06:37 👤 Analytics
+- 2026-11-28 06:36 👤 Indexing link
+- 2026-11-28 06:36 👤 Indexing taaza
+- 2026-11-28 06:35 👤 Link se traffic
+- 2026-11-28 02:42 👤 📥 Leads
+- 2026-11-27 20:12 👤 Link se traffic
+- 2026-11-27 20:12 👤 💬 Comment haal
+- 2026-11-27 20:12 👤 📥 Leads
+- 2026-11-27 17:20 👤 📥 Leads
+- 2026-11-27 17:07 👤 📥 Leads
+- 2026-11-27 16:24 👤 📥 Leads
+- 2026-11-27 14:19 👤 Indexing
+- 2026-11-27 14:19 👤 Link se traffic
+- 2026-11-27 11:36 👤 Link se traffic
+- 2026-11-27 11:36 👤 Indexing taaza
+- 2026-11-27 11:36 👤 📥 Leads
+- 2026-11-27 10:11 👤 pending indexing
+- 2026-11-27 09:34 👤 indexing link
+- 2026-11-27 09:16 👤 Link se traffic
+- 2026-11-27 04:12 👤 📥 Leads
+- 2026-11-26 20:42 👤 Link se traffic
+- 2026-11-26 19:39 👤 📥 Leads
+- 2026-11-26 19:39 👤 💬 Comment haal
+- 2026-11-26 18:30 👤 ⏳ Pending
+- 2026-11-26 18:30 👤 📥 Leads
+- 2026-11-26 18:15 👤 Excess
+- 2026-11-26 18:09 👤 Bot bhai 1-2 post kar do
+- 2026-11-26 17:02 👤 Traffic
+- 2026-11-26 16:13 👤 link traffic
+- 2026-11-26 13:28 👤 Pending indexing
+- 2026-11-26 09:37 👤 📥 Leads
+- 2026-11-26 08:55 👤 Mere kaam
+- 2026-11-26 08:54 👤 ho gaya private dns
+- 2026-11-26 08:52 👤 ho gaya pin
+- 2026-11-26 08:52 👤 ho gaya poll
+- 2026-11-26 08:52 👤 ho gaya t7 story
+- 2026-11-26 08:51 👤 ho gaya bing jaanch
+- 2026-11-26 08:50 👤 ho gaya pinterest secret
+- 2026-11-26 08:49 👤 Mera kaam
+- 2026-11-26 08:03 👤 Traffic
+- 2026-11-26 08:02 👤 Indexing link
+- 2026-11-26 05:06 👤 🗓 Master schedule
+- 2026-11-26 05:06 👤 📥 Leads
+- 2026-11-26 05:04 👤 Kal traffic
+- 2026-11-26 05:03 👤 ⏳ Pending
+- 2026-11-26 05:02 👤 ⬅️ Main menu
+- 2026-11-26 05:02 👤 📥 Leads
+- 2026-11-26 05:02 👤 Schedule video
+- 2026-11-25 20:38 👤 Traffic
+- 2026-11-25 20:38 👤 📥 Leads
+- 2026-11-25 19:48 👤 📊 Aaj ka services hisaab
+- 2026-11-25 19:48 👤 📥 Leads
+- 2026-11-25 19:14 👤 Traffic
+- 2026-11-25 18:56 👤 📥 Leads
+- 2026-11-25 18:46 👤 💬 Services comment
+- 2026-11-25 18:45 👤 📥 Leads
+- 2026-11-25 18:14 👤 💬 Services comment
+- 2026-11-25 18:13 👤 📥 Leads
+- 2026-11-25 17:45 👤 Traffic link se
+- 2026-11-25 16:49 👤 Kon kon se page per aaya
+- 2026-11-25 16:49 👤 Link se traffic
+- 2026-11-25 16:38 👤 Indexing link
+- 2026-11-25 16:38 👤 Service like
+- 2026-11-25 16:38 👤 💬 Services comment
+- 2026-11-25 16:25 👤 📥 Leads
+- 2026-11-25 13:53 👤 📥 Leads
+- 2026-11-25 13:53 👤 📊 Aaj ka services hisaab
+- 2026-11-25 12:25 👤 📥 Leads
+- 2026-11-25 12:25 👤 📂 Khule kaam
+- 2026-11-25 12:25 👤 📊 Aaj ka services hisaab
+- 2026-11-25 11:52 👤 📊 Aaj ka services hisaab
+- 2026-11-25 11:27 👤 ✍ Manual kaam likho
+- 2026-11-25 11:27 👤 📊 Aaj ka services hisaab
+- 2026-11-25 11:27 👤 📂 Khule kaam
+- 2026-11-25 11:05 👤 📒 Bahi-khata
+- 2026-11-25 11:05 👤 📂 Khule kaam
+- 2026-11-25 11:05 👤 📊 Aaj ka services hisaab
+- 2026-11-25 11:05 👤 🎬 Services namoona
+- 2026-11-25 10:13 👤 🖼 Services post namoona
+- 2026-11-25 10:13 👤 🎟 Bonus
+- 2026-11-25 10:12 👤 🧾 Services 7 din
+- 2026-11-25 10:12 👤 ✍ Manual kaam likho
+- 2026-11-25 10:12 👤 📒 Bahi-khata
+- 2026-11-25 10:12 👤 📊 Aaj ka services hisaab
+- 2026-11-25 10:12 👤 📂 Khule kaam
+- 2026-11-25 10:09 👤 indexing link
+- 2026-11-25 10:08 👤 indexing link
+- 2026-11-25 10:01 👤 💬 Services comment
+- 2026-11-25 10:01 👤 📒 Bahi-khata
+- 2026-11-25 10:01 👤 📊 Aaj ka services hisaab
+- 2026-11-25 08:20 👤 Bot bhai kal traffic bada hai ya ghata hai link se
+- 2026-11-25 08:19 👤 Indexing link
+- 2026-11-25 08:19 👤 Kal link se kitne log aaye
+- 2026-11-25 07:50 👤 Video kitne upload huyi aaj
+- 2026-11-25 07:13 👤 Canary
+- 2026-11-25 07:06 👤 Index link
+- 2026-11-25 07:05 👤 🎬 Services namoona
+- 2026-11-25 06:59 👤 🎬 Services namoona
+- 2026-11-25 06:52 👤 💬 Services comment
+- 2026-11-25 06:51 👤 📒 Bahi-khata
+- 2026-11-25 06:51 👤 📊 Aaj ka services hisaab
+- 2026-11-25 06:51 👤 📂 Khule kaam
+- 2026-11-25 06:50 👤 SH261124APJ1 lost
+- 2026-11-25 06:49 👤 SH261124APJ1 lost
+- 2026-11-25 06:48 👤 📒 Bahi-khata
+- 2026-11-25 06:48 👤 🎬 Services namoona
+- 2026-11-25 06:32 👤 📥 Leads
+- 2026-11-25 06:32 👤 📂 Khule kaam
+- 2026-11-25 06:32 👤 🧾 Services 7 din
+- 2026-11-25 06:31 👤 🎬 Services namoona
+- 2026-11-25 06:31 👤 🧾 Services
+- 2026-11-25 06:30 👤 bonus haal
+- 2026-11-25 06:28 👤 bonus set ref_pct 15
+- 2026-11-25 05:08 👤 📥 Leads
+- 2026-11-25 05:08 👤 📂 Khule kaam
+- 2026-11-25 05:03 👤 Views total
+- 2026-11-25 05:03 👤 Graff daily gowth
+- 2026-11-25 05:00 👤 Kal link se traffic
+- 2026-11-25 04:48 👤 🎬 Services namoona
+- 2026-11-25 04:48 👤 🧾 Services
+- 2026-11-25 04:47 👤 🗓 Master schedule
+- 2026-11-25 04:45 👤 📥 Leads
+- 2026-11-25 04:44 👤 📥 Leads
+- 2026-11-25 04:43 👤 dm ijaazat
+- 2026-11-25 04:32 👤 SH261124VCND lost
+- 2026-11-25 04:23 👤 Indexing link
+- 2026-11-25 03:42 👤 📊 Aaj ka services hisaab
+- 2026-11-25 03:33 👤 🎬 Services namoona
+- 2026-11-25 03:33 👤 🧾 Services
+- 2026-11-25 03:32 👤 🗓 Master schedule
+- 2026-11-24 19:54 👤 Indexing link
+- 2026-11-24 19:35 👤 Link se traffic
+- 2026-11-24 19:32 👤 🎬 Services namoona
+- 2026-11-24 19:32 👤 💬 Services comment
+- 2026-11-24 19:32 👤 Bot bhai video kya kya kya schedule hai
+- 2026-11-24 19:06 👤 🎬 Services namoona
+- 2026-11-24 19:06 👤 🧾 Services
+- 2026-11-24 18:08 👤 🩺 Sab theek?
+- 2026-11-24 18:08 👤 ⬅️ Main menu
+- 2026-11-24 17:54 👤 ✍ Manual kaam likho
+- 2026-11-24 17:24 👤 🎬 Services namoona
+- 2026-11-24 17:24 👤 🧾 Services
+- 2026-11-24 17:03 👤 📅 Season list
+- 2026-11-24 17:03 👤 📒 Bahi-khata
+- 2026-11-24 17:03 👤 📂 Khule kaam
+- 2026-11-24 17:03 👤 📊 Aaj ka services hisaab
+- 2026-11-24 17:02 👤 Aaj website per kitne log aaye link se
+- 2026-11-24 16:04 👤 🎬 Services namoona
+- 2026-11-24 16:04 👤 🧾 Services
+- 2026-11-24 16:03 👤 services instagram sunonatak chalu
+- 2026-11-24 14:55 👤 services video namoona
+- 2026-11-24 13:27 👤 services video namoona
+- 2026-11-24 13:17 👤 Namoona services video
+- 2026-11-24 11:26 👤 services video namoona
+- 2026-11-24 11:26 👤 रिज्यूमे
+- 2026-11-24 10:32 👤 services video namoona
+- 2026-11-24 10:08 👤 services video namoona
+- 2026-11-24 09:53 👤 services awaaz jaanch
+- 2026-11-24 08:47 👤 services video namoona
+- 2026-11-24 08:00 👤 services upi ***-6@ybl
+- 2026-11-24 04:55 👤 services video namoona
+- 2026-11-24 03:58 👤 Link se traffic
+- 2026-11-24 03:53 👤 services video namoona
+- 2026-11-24 03:49 👤 🩺 Sab theek?
+- 2026-11-24 03:48 👤 services video namoona
+- 2026-11-24 03:45 👤 🧪 Namoona
+- 2026-11-23 21:17 👤 ⏳ Pending
+- 2026-11-23 21:17 👤 🩺 Sab theek?
+- 2026-11-23 20:56 👤 services chalu
+- 2026-11-23 20:54 👤 Service chalu
+- 2026-11-23 20:39 👤 Link se traffic table format
+- 2026-11-23 20:03 👤 🩺 Sab theek?
+- 2026-11-23 20:03 👤 Jabab haal
+- 2026-11-23 19:01 👤 facebook pahadi swal
+- 2026-11-23 19:00 👤 whatapp pahadi swal
+- 2026-11-23 18:42 👤 🩺 Sab theek?
+- 2026-11-23 18:13 👤 Total views lao sab plateform ki
+- 2026-11-23 18:12 👤 Facebook views
+- 2026-11-23 18:12 👤 Instgram views
+- 2026-11-23 18:12 👤 Total views
+- 2026-11-23 18:12 👤 Views
+- 2026-11-23 17:49 👤 Pending indexing link
+- 2026-11-23 17:48 👤 link se traffic
+- 2026-11-23 17:24 👤 🩺 Sab theek?
+- 2026-11-23 17:12 👤 🩺 Sab theek?
+- 2026-11-23 16:40 👤 🩺 Sab theek?
+- 2026-11-23 16:27 👤 Indexing
+- 2026-11-23 11:59 👤 Indexing bakance
+- 2026-11-23 09:48 👤 🩺 Sab theek?
+- 2026-11-23 09:10 👤 Video schedule
+- 2026-11-23 09:10 👤 🩺 Sab theek?
+- 2026-11-23 09:01 👤 Aaj kitni video chale gye ab tak
+- 2026-11-23 08:28 👤 Link traffic table format
+- 2026-11-23 06:52 👤 Indexing link
+- 2026-11-23 06:44 👤 Bot bhai Gemini ka kon sa model chl rha hai usko bataon
+- 2026-11-23 06:43 👤 🩺 Sab theek?
+- 2026-11-23 06:42 👤 Pending indexing
+- 2026-11-23 06:40 👤 Indexing link
+- 2026-11-23 06:39 👤 Link se traffic table format
+- 2026-11-23 02:20 👤 Indexing link
+- 2026-11-23 02:20 👤 ⏳ Pending
+- 2026-11-23 02:16 👤 Link se traffic table format
+- 2026-11-23 02:09 👤 🩺 Sab theek?
+- 2026-11-22 21:00 👤 🩺 Sab theek?
+- 2026-11-22 20:41 👤 Traffic table format
+- 2026-11-22 20:39 👤 🩺 Sab theek?
+- 2026-11-22 20:11 👤 🩺 Sab theek?
+- 2026-11-22 20:03 👤 🩺 Sab theek?
+- 2026-11-22 19:57 👤 Auto doctor
+- 2026-11-22 19:57 👤 🩺 Sab theek?
+- 2026-11-22 19:45 👤 🩺 Sab theek?
+- 2026-11-22 19:39 👤 Website full audit
+- 2026-11-22 19:35 👤 Pura haal
+- 2026-11-22 19:31 👤 Website doctor
+- 2026-11-22 19:31 👤 Facebook views
+- 2026-11-22 19:31 👤 Instagram views
+- 2026-11-22 19:31 👤 Instagram per aaj k views
+- 2026-11-22 19:30 👤 Views
+- 2026-11-22 19:19 👤 WhatsApp post pahadi
+- 2026-11-22 19:16 👤 Facebook pahadi post
+- 2026-11-22 19:15 👤 Auto doctor
+- 2026-11-22 19:14 👤 Audit
+- 2026-11-22 19:09 👤 🩺 Sab theek?
+- 2026-11-22 19:08 👤 Auto doctor
+- 2026-11-22 18:46 👤 🩺 Sab theek?
+- 2026-11-22 18:20 👤 🩺 Sab theek?
+- 2026-11-22 18:16 👤 🩺 Sab theek?
+- 2026-11-22 18:14 👤 🩺 Sab theek?
+- 2026-11-22 18:10 👤 🩺 Sab theek?
+- 2026-11-22 18:02 👤 Auto doctor
+- 2026-11-22 17:59 👤 🩺 Sab theek?
+- 2026-11-22 17:41 👤 Total views
+- 2026-11-22 17:41 👤 Views
+- 2026-11-22 17:40 👤 📊 Aaj ka haal
+- 2026-11-22 17:19 👤 📖 Poora menu
+- 2026-11-22 17:19 👤 Auto doctor
+- 2026-11-22 17:18 👤 Website audit
+- 2026-11-22 17:12 👤 📖 Poora menu
+- 2026-11-22 17:07 👤 🩺 Sab theek?
+- 2026-11-22 17:03 👤 🩺 Sab theek?
+- 2026-11-22 17:02 👤 📊 Aaj ka haal
+- 2026-11-22 17:02 👤 ⏳ Pending
+- 2026-11-22 16:58 👤 Abhi tak kitni video gyi bot bhai
+- 2026-11-22 16:32 👤 auto doctor
+- 2026-11-22 16:11 👤 Auto doctor
+- 2026-11-22 15:45 👤 indexing linkk
+- 2026-11-22 15:45 👤 doctor
+- 2026-11-22 15:15 👤 Video link se kitna traffic aaya table format per do
+- 2026-11-22 15:09 👤 💬 Comment haal
+- 2026-11-22 15:08 👤 Link se traffic table format
+- 2026-11-22 15:08 👤 Ink se traffic
+- 2026-11-22 14:56 👤 Indexing audit
+- 2026-11-22 14:53 👤 Link traffic
+- 2026-11-22 14:43 👤 libk se traffic
+- 2026-11-22 14:30 👤 📖 Poora menu
+- 2026-11-22 14:28 👤 Jo pending hai indexing nhi huye hai unki list de do
+- 2026-11-22 14:25 👤 Indexing link
+- 2026-11-22 14:07 👤 Auto doctor
+- 2026-11-22 13:11 👤 Aaj k new page batao
+- 2026-11-22 13:10 👤 Kitne page index nhi huye hai
+- 2026-11-22 13:06 👤 https://sabhisaab.com/jawab
+
+Thik karke do doctor jabab post kyu nhibho rha hai
+- 2026-11-22 13:05 👤 Website doctor jabab page thik karo kyu atka hai wo
+- 2026-11-22 13:00 👤 Link se traffic
+- 2026-11-22 12:59 👤 /menu
+- 2026-11-22 12:59 👤 📖 Poora menu
+- 2026-11-22 12:59 👤 📖 Poora menu
+- 2026-11-22 12:58 👤 Doctor
+- 2026-11-22 12:15 👤 Indexing link
+- 2026-11-22 12:06 👤 Indexing balance latest
+- 2026-11-22 11:11 👤 Instagram se kitna traffic aaya
+- 2026-11-22 11:09 👤 Link se traffic table format
+- 2026-11-22 10:44 👤 🎬 Abhi video
+- 2026-11-22 09:48 👤 Link se traffic table format
+- 2026-11-22 09:47 👤 Indexing link
+- 2026-11-22 08:18 👤 📊 Aaj ka haal
+- 2026-11-22 08:18 👤 💬 Comment haal
+- 2026-11-22 08:17 👤 🎨 24 Look
+- 2026-11-22 08:17 👤 👑 Pro 50 Deck
+- 2026-11-22 08:17 👤 🩺 Sab theek?
+- 2026-11-22 08:13 👤 Bing haal
+- 2026-11-22 08:08 👤 website doctor
+- 2026-11-22 08:06 👤 indexing link
+- 2026-11-22 08:06 👤 indexing pending
+- 2026-11-22 08:06 👤 pending  indexing
+- 2026-11-22 06:27 👤 Aaj kitni video gyi hai
+- 2026-11-22 06:26 👤 📊 Aaj ka haal
+- 2026-11-22 06:07 👤 🎬 Abhi video
+- 2026-11-22 03:24 👤 Link se traffic table format
+- 2026-11-21 19:49 👤 Link se kitne log aaye table format
+- 2026-11-21 18:46 👤 ⏰ Best time
+- 2026-11-21 18:39 👤 whatsapp pahadi post
+- 2026-11-21 17:03 👤 Indexing kitni huyi aaj
+- 2026-11-21 17:03 👤 Latest link table format audiance
+- 2026-11-21 14:56 👤 Table format per do website per kitne log aaye link se
+- 2026-11-21 14:54 👤 Table format per do link
+- 2026-11-21 13:37 👤 📖 Poora menu
+- 2026-11-21 12:56 👤 📖 Poora menu
+- 2026-11-21 12:56 👤 Gemini mar gye kya
+- 2026-11-21 12:55 👤 Bot bhai mst gye ho ya jinda ho
+- 2026-11-21 12:53 👤 🩺 Sab theek?
+- 2026-11-21 12:53 👤 📊 Aaj ka haal
+- 2026-11-21 12:51 👤 indexing pending
+- 2026-11-21 12:50 👤 pending url latest
+- 2026-11-21 07:00 👤 Bot bhai jo log aa rhe hai wo website per kitni der ruk rhe hai
+- 2026-11-21 06:56 👤 Bot bhai kuch growth ho rhi hai ya nhi website ki
+- 2026-11-21 06:55 👤 Indexing kitne nhi huye hai
+- 2026-11-21 06:53 👤 Aaj kitni video upload huyi hai  aur kab kab schedule hai upload ka
+- 2026-11-21 06:48 👤 Wo wala swal se do
+- 2026-11-21 06:45 👤 instagram post
+- 2026-11-21 06:43 👤 WhatsApp post
+- 2026-11-21 06:43 👤 WhatsApp post
+- 2026-11-21 06:43 👤 WhatsApp post
+- 2026-11-21 06:43 👤 WhatsApp post
+- 2026-11-21 06:43 👤 WhatsApp post
+- 2026-11-21 06:42 👤 WhatsApp post
+- 2026-11-21 06:42 👤 WhatsApp post
+- 2026-11-21 06:42 👤 WhatsApp post
+- 2026-11-21 06:42 👤 WhatsApp post
+- 2026-11-21 06:42 👤 WhatsApp post
+- 2026-11-21 06:42 👤 WhatsApp post
+- 2026-11-21 06:41 👤 WhatsApp post
+- 2026-11-21 06:41 👤 WhatsApp post
+- 2026-11-21 06:41 👤 What's post
+- 2026-11-21 06:41 👤 Pahadi post
+- 2026-11-21 05:12 👤 New swal jo bne hai unke de do
+- 2026-11-21 05:12 👤 Facebook post
+- 2026-11-21 05:12 👤 Facebook post
+- 2026-11-21 05:11 👤 Facebook post
+- 2026-11-21 05:11 👤 Facebook post
+- 2026-11-21 05:09 👤 Facebook post
+- 2026-11-21 05:09 👤 Pahadi post swal
+- 2026-11-21 05:08 👤 Pahadi post swal
+- 2026-11-21 05:08 👤 Pahadi post swal
+- 2026-11-21 04:50 👤 Table format per do traffic
+- 2026-11-21 04:41 👤 Kitne indexing nhi huye hai batao
+- 2026-11-21 04:36 👤 Link traffic
+- 2026-11-20 19:39 👤 Website link traffic
+- 2026-11-20 19:26 👤 Facebook post post pahadi
+- 2026-11-20 18:39 👤 Indexing link
+- 2026-11-20 18:17 👤 Indexing link
+- 2026-11-20 18:14 👤 Kitne page index nhi huye hai
+- 2026-11-20 18:07 👤 Facebook post suno natak
+- 2026-11-20 18:06 👤 Facebook post pahadi
+- 2026-11-20 16:17 👤 indexing
+- 2026-11-20 14:43 👤 Link se traffic
+- 2026-11-20 11:47 👤 Video link se traffic
+- 2026-11-20 11:46 👤 Hamare link se kitne log aaye
+- 2026-11-20 11:28 👤 Facebook post swal
+- 2026-11-20 10:05 👤 📖 Poora menu
+- 2026-11-20 07:40 👤 Facebook post pahadi
+- 2026-11-20 07:09 👤 Pahadi swal facebook post
+- 2026-11-20 06:09 👤 Indexing
+- 2026-11-20 06:09 👤 Indexing audit
+- 2026-11-20 06:09 👤 Indexing kitne bache hai
+- 2026-11-20 06:07 👤 Traffic
+- 2026-11-20 06:07 👤 💬 Comment haal
+- 2026-11-20 05:44 👤 Facebook post pahadi
+- 2026-11-20 05:35 👤 🧪 Namoona
+- 2026-11-20 05:32 👤 Master audit
+- 2026-11-20 04:40 👤 Facebook post bina brand
+- 2026-11-20 04:40 👤 Facebook post bina brand
+- 2026-11-20 04:40 👤 Facebook post bina brand
+- 2026-11-20 04:40 👤 Facebook post bina brand
+- 2026-11-20 04:39 👤 Facebook post bina brand
+- 2026-11-20 04:39 👤 Pahadi facebook post
+- 2026-11-20 04:26 👤 Link se kitne log aaye website per table format
+- 2026-11-20 04:25 👤 ⏳ Pending
+- 2026-11-20 04:25 👤 📊 Aaj ka haal
+- 2026-11-20 04:04 👤 Auto doctor
+- 2026-11-19 21:08 👤 Auto doctor
+- 2026-11-19 20:55 👤 ⏳ Pending
+- 2026-11-19 20:49 👤 Website jabab publish huwa ya nhi bataye
+- 2026-11-19 20:23 👤 Autodoctor
+- 2026-11-19 20:17 👤 Indexing
+- 2026-11-19 20:14 👤 Bot bhai answer sheet website per lag rhi hai ya nhi
+- 2026-11-19 20:13 👤 ▶️ Resume
+- 2026-11-19 20:13 👤 ⏸ Pause
+- 2026-11-19 20:13 👤 ▶️ Resume
+- 2026-11-19 20:07 👤 ⏳ Pending
+- 2026-11-19 19:53 👤 ⏳ Pending
+- 2026-11-19 19:52 👤 master audit
+- 2026-11-19 19:42 👤 Link se traffic
+- 2026-11-19 19:36 👤 Facebook post suno natak
+- 2026-11-19 19:35 👤 Facebook post sabhisab money
+- 2026-11-19 19:35 👤 Facebook post sabhisab money
+- 2026-11-19 19:35 👤 Koi bhi de do badiya sa facebook post
+- 2026-11-19 19:34 👤 Pahadi swal facebook post
+- 2026-11-19 19:34 👤 Pahadi swal facebook post
+- 2026-11-19 18:46 👤 📖 Poora menu
+- 2026-11-19 18:38 👤 Link se traffic table format
+- 2026-11-19 18:02 👤 Facebook post do pahadi hisab ki
+- 2026-11-19 18:02 👤 Facebook post do swal
+- 2026-11-19 18:02 👤 Facebook post do swal
+- 2026-11-19 17:08 👤 📊 Aaj ka haal
+- 2026-11-19 17:05 👤 Link se traffic kitne aaye table format per do
+- 2026-11-19 11:10 👤 📖 Poora menu
+- 2026-11-19 11:08 👤 📖 Poora menu
+- 2026-11-19 11:08 👤 Audit
+- 2026-11-19 11:08 👤 Audit chalao
+- 2026-11-19 11:07 👤 📖 Poora menu
+- 2026-11-19 11:06 👤 Kitne page index huye google per
+- 2026-11-19 11:02 👤 Table format per do kitne log aata hai
+- 2026-11-19 11:00 👤 📖 Poora menu
+- 2026-11-19 10:57 👤 GSC Indexing latest abhi pta karke do kitne pending hai
+- 2026-11-19 10:56 👤 Indexing latest abhi pta karke do kitne pending hai
+- 2026-11-19 10:52 👤 ⏳ Pending
+- 2026-11-19 10:52 👤 📊 Aaj ka haal
+- 2026-11-19 10:42 👤 ⏳ Pending
+- 2026-11-19 10:19 👤 📊 Aaj ka haal
+- 2026-11-19 10:19 👤 ⏳ Pending
+- 2026-11-19 10:19 👤 ⏳ Pending
+- 2026-11-19 09:55 👤 Indexing
+- 2026-11-19 09:36 👤 Pahadi facebook post
+- 2026-11-19 06:44 👤 features
+- 2026-11-19 06:40 👤 vote chalu
+- 2026-11-19 06:39 👤 jawab digest chalu
+- 2026-11-19 06:31 👤 Latest update do link se kitne log aaye
+- 2026-11-19 05:57 👤 Link se traffic
+- 2026-11-19 05:53 👤 WhatsApp post
+- 2026-11-19 05:53 👤 WhatsApp k liye post do pahadi
+- 2026-11-19 05:40 👤 ⏳ Pending
+- 2026-11-19 04:29 👤 Facebook post pahadi swal
+- 2026-11-19 04:28 👤 Facebook post swal
+- 2026-11-19 04:27 👤 ⏳ Pending
+- 2026-11-19 03:57 👤 Link se traffic table format per do latest
+- 2026-11-18 20:42 👤 Link se traffic batao table format per latest
+- 2026-11-18 20:07 👤 Traffic link table format per do
+- 2026-11-18 20:06 👤 Link table format per
+- 2026-11-18 19:05 👤 pahadi insta post
+- 2026-11-18 18:55 👤 Swal wali facebook post
+- 2026-11-18 18:55 👤 Swal wali facebook post
+- 2026-11-18 18:55 👤 Swal wali facebook post
+- 2026-11-18 18:54 👤 pahadi post facebook group k liye do
+- 2026-11-18 18:54 👤 Pahadi post
+- 2026-11-18 18:53 👤 Traffic table format per do
+- 2026-11-18 18:48 👤 📖 Poora menu
+- 2026-11-18 18:48 👤 Indexing batao
+- 2026-11-18 18:47 👤 🩺 Sab theek?
+- 2026-11-18 17:40 👤 Link se website per kitne log aaye detail do table format per
+- 2026-11-18 17:26 👤 Pahadi swal post
+- 2026-11-18 17:26 👤 Pahadi swal
+- 2026-11-18 16:53 👤 To aaj gyi nhi kya koi bhi post make.com aur linkdin per
+- 2026-11-18 16:53 👤 Aaj linkdin per kitni post gyi hai
+- 2026-11-18 16:47 👤 Growth graff
+- 2026-11-18 16:47 👤 Graff
+- 2026-11-18 16:31 👤 Link se website per kitne log aaye detail do table format per
+- 2026-11-18 08:30 👤 Link se kitne log aaye table banao
+- 2026-11-18 06:48 👤 Bot bhai hamare link se kitne log aaye
+- 2026-11-18 06:28 👤 pahadi sawal post
+- 2026-11-18 06:27 👤 Pahadi post
+- 2026-11-18 06:27 👤 naye kaam haal
+- 2026-11-18 06:26 👤 Restart
+- 2026-11-18 06:16 👤 Ek post do
+- 2026-11-18 05:55 👤 naye kaam haal.
+- 2026-11-18 05:55 👤 restart
+- 2026-11-18 05:49 👤 naye kaam haal
+- 2026-11-18 04:32 👤 Indexing kitne rah gye hai jo google ne nhi kiye
+- 2026-11-18 04:27 👤 💬 Comment haal
+- 2026-11-18 04:14 👤 Traffic table format se do
+- 2026-11-17 21:26 👤 Traffic table format se do
+- 2026-11-17 20:09 👤 Traffic table format se do
+- 2026-11-17 20:09 👤 📊 Aaj ka haal
+- 2026-11-17 20:08 👤 🩺 Sab theek?
+- 2026-11-17 20:06 👤 📖 Poora menu
+- 2026-11-17 20:06 👤 Hamare link se kitne log aaye
+- 2026-11-17 19:49 👤 /quizgroup
+- 2026-11-17 19:46 👤 Aaj kitne log aaye link se
+- 2026-11-17 19:43 👤 /quizgroup
+- 2026-11-17 19:37 👤 quora: <koi sawal
+- 2026-11-17 19:36 👤 /quizgroup
+- 2026-11-17 17:56 👤 LinkedIn par 2 post
+- 2026-11-17 17:55 👤 dailymotion roz 3
+- 2026-11-17 17:54 👤 ⏳ Pending
+- 2026-11-17 17:51 👤 Dailymotion per kitni gyi
+- 2026-11-17 17:44 👤 Ek video aur bhejo dailymotion per
+- 2026-11-17 17:44 👤 Dailymotion haal
+- 2026-11-17 17:43 👤 Aaj ka pin batao kitne banaye
+- 2026-11-17 17:43 👤 Aaj pin kitne bane
+- 2026-11-17 17:43 👤 Pinterest per aaj kitne pin huye
+- 2026-11-17 17:28 👤 kitne page index nahi
+- 2026-11-17 17:27 👤 video link se kitne log
+- 2026-11-17 16:49 👤 Kitne page index nhi huye hai fresh report pta karke batao
+- 2026-11-17 16:48 👤 dailymotion haal
+- 2026-11-17 16:40 👤 📖 Poora menu
+- 2026-11-17 16:39 👤 Hamare video link se kitne log aaye latest update
+- 2026-11-17 16:39 👤 dailymotion haal
+- 2026-11-17 16:17 👤 🎬 Abhi video
+- 2026-11-17 15:36 👤 Aap ek video banakar dalu usme
+- 2026-11-17 15:36 👤 Daily motion per banao video
+- 2026-11-17 15:36 👤 🎬 Abhi video
+- 2026-11-17 15:35 👤 🩺 Sab theek?
+- 2026-11-17 12:32 👤 🩺 Sab theek?
+- 2026-11-17 11:52 👤 Indexing
+- 2026-11-17 10:02 👤 Vm audit
+- 2026-11-17 09:56 👤 Vm audit
+- 2026-11-17 09:53 👤 📖 Poora menu
+- 2026-11-17 09:52 👤 📖 Poora menu
+- 2026-11-17 09:51 👤 🩺 Sab theek?
+- 2026-11-17 09:51 👤 dailymotion channel sabhisaab
+- 2026-11-17 09:33 👤 ***
+- 2026-11-17 08:49 👤 Dailymotion secret ***
+- 2026-11-17 08:48 👤 Api secret
+- 2026-11-17 08:48 👤 ***
+- 2026-11-17 08:48 👤 ***
+- 2026-11-17 08:47 👤 🩺 Sab theek?
+- 2026-11-17 06:47 👤 indexing link
+- 2026-11-17 06:46 👤 🩺 Sab theek?
+- 2026-11-17 03:56 👤 🎬 Abhi video
+- 2026-11-16 22:56 👤 report table 7 din
+- 2026-11-16 22:56 👤 auto doctor
+- 2026-11-16 22:55 👤 tracking fix
+- 2026-11-16 22:54 👤 🩺 Sab theek?
+- 2026-11-16 22:42 👤 🩺 Sab theek?
+- 2026-11-16 21:51 👤 owner link
+- 2026-11-16 21:48 👤 linkedin haal
+- 2026-11-16 21:38 👤 linkedin abhi
+- 2026-11-16 21:37 👤 linkedin chalu
+- 2026-11-16 21:20 👤 linkedin band
+- 2026-11-16 20:58 👤 linkedin namoona
+- 2026-11-16 20:58 👤 📖 Poora menu
+- 2026-11-16 20:57 👤 🧪 Namoona
+- 2026-11-16 20:13 👤 Bot bhai aaj video link se kitne log aaye
+- 2026-11-16 17:05 👤 📖 Poora menu
+- 2026-11-16 17:04 👤 Bot bhai hamare video link se website per aaj kitne lag aaye
+- 2026-11-16 16:51 👤 ho gaya adsense apply
+- 2026-11-16 16:50 👤 ho gaya adsense jodna
+- 2026-11-16 16:18 👤 adsense id ***
+- 2026-11-16 15:29 👤 🧪 Namoona
+- 2026-11-16 15:26 👤 Not set wala kya hai ye kon se platform se aaya
+- 2026-11-16 15:25 👤 Link se batao
+- 2026-11-16 15:24 👤 Bot bhai hamare video link se kitne log aaye brand wise batao
+- 2026-11-16 09:41 👤 Ye jab index ho rakhe hai to kyu de rhe ho kya karan hai batao
+- 2026-11-16 06:37 👤 ⏳ Pending
+- 2026-11-16 06:03 👤 📖 Poora menu
+- 2026-11-16 06:02 👤 💬 Comment haal
+- 2026-11-16 06:02 👤 📊 Aaj ka haal
+- 2026-11-16 06:01 👤 Not set per 2 log ye kaha se aaye hai bot bhai
+- 2026-11-16 05:58 👤 Kaha aa rha hai bot bhai mere ko alag alag data chahiye
+- 2026-11-16 05:58 👤 📖 Poora menu
+- 2026-11-16 05:57 👤 Bing se kitne log aaye
+- 2026-11-16 05:57 👤 Pinterest se kitne log aaye
+- 2026-11-16 05:55 👤 Bot bhai hamare link se kitne log aaye hai aaj
+- 2026-11-16 02:59 👤 📖 Poora menu
+- 2026-11-16 02:59 👤 Bot bhai hamare video ke link se kitne log aaye website per
+- 2026-11-15 09:57 👤 Ye batao hamare video link se kitne log aaye website per bataye
+- 2026-11-15 09:44 👤 Health
+- 2026-11-15 06:23 👤 Total kitne video upload huyi hai aaj
+- 2026-11-15 06:22 👤 9.30 wali video ban gyi hai ya nhi abhi batao
+- 2026-11-15 06:22 👤 Schedule time kya kya hai aaj kal video ka
+- 2026-11-15 06:07 👤 🧪 Namoona
+- 2026-11-15 05:55 👤 🧪 Namoona
+- 2026-11-15 05:07 👤 🧪 Namoona
+- 2026-11-15 04:48 👤 🧪 Namoona
+- 2026-11-14 19:42 👤 📖 Poora menu
+- 2026-11-14 19:42 👤 Indexing
+- 2026-11-14 19:27 👤 📖 Poora menu
+- 2026-11-14 10:36 👤 📖 Poora menu
+- 2026-11-14 10:34 👤 indixing report do latest
+- 2026-11-14 07:51 👤 queue haal
+- 2026-11-14 07:46 👤 📖 Poora menu
+- 2026-11-14 02:21 👤 📖 Poora menu
+- 2026-11-13 19:55 👤 🧪 Namoona
+- 2026-11-13 17:18 👤 💬 Comment haal
+- 2026-11-13 11:31 👤 Aaj bing ko kitne link bheje indexing k liyev
+- 2026-11-13 11:29 👤 📖 Poora menu
+- 2026-11-13 03:05 👤 Bot bhai video k link se traffic aa rha hai ya nhi
+- 2026-11-13 02:20 👤 Nifty bot ki file dena
+- 2026-11-13 02:18 👤 🩺 Sab theek?
+- 2026-11-13 01:47 👤 📖 Poora menu
+- 2026-11-12 03:46 👤 📖 Poora menu
+- 2026-11-12 03:45 👤 Bot bhai pintrest se kitne log aaye website per
+- 2026-11-12 03:02 👤 🧪 Namoona
+- 2026-11-12 02:32 👤 🧪 Namoona
+- 2026-11-11 19:53 👤 /jawab
+- 2026-11-11 19:43 👤 💬 Comment haal
+- 2026-11-11 18:26 👤 💬 Comment haal
+- 2026-11-11 18:09 👤 Latest google ke kitne page indexing nhi huyi hai
+- 2026-11-11 18:07 👤 Abhi tak bing per kitne page index huye hai
+- 2026-11-11 18:07 👤 Bing se
+- 2026-11-11 18:07 👤 Pinterest se kitne aaye
+- 2026-11-11 18:06 👤 Bot bhai aaj video link se kitne log aaye hamare website per
+- 2026-11-11 11:14 👤 💬 Comment haal
+- 2026-11-11 11:14 👤 Bing se dekho traffic kitna aaya
+- 2026-11-11 11:13 👤 Ye batao pintrest se kitna traffic website per aa rha hai
+- 2026-11-11 10:12 👤 Bing ne kitne index kiye aaj tak
+- 2026-11-11 10:10 👤 📖 Poora menu
+- 2026-11-11 10:09 👤 Video link se kitne log aaye website per aaj
+- 2026-11-11 10:09 👤 💬 Comment haal
+- 2026-11-11 07:56 👤 💬 Comment haal
+- 2026-11-11 07:47 👤 vm audit
+- 2026-11-11 07:47 👤 vm full audit
+- 2026-11-11 07:38 👤 backup password reset
+- 2026-11-11 07:36 👤 backup password reset
+- 2026-11-11 07:25 👤 story jaanch
+- 2026-11-11 06:06 👤 💬 Comment haal
+- 2026-11-11 05:58 👤 💬 Comment haal
+- 2026-11-11 05:45 👤 💬 Comment haal
+- 2026-11-11 05:06 👤 Comment login per saare page jud gye kya
+- 2026-11-11 05:03 👤 yt comment login pahadi
+- 2026-11-11 05:03 👤 💬 Comment haal
+- 2026-11-11 04:57 👤 💬 Comment haal
+- 2026-11-11 04:56 👤 yt comment login pahadi
+- 2026-11-11 04:47 👤 📖 Poora menu
+- 2026-11-11 04:22 👤 quiz bot haal
+- 2026-11-11 04:21 👤 💬 Comment haal
+- 2026-11-11 04:20 👤 yt comment login pahadi
+- 2026-11-11 04:20 👤 💬 Comment haal
+- 2026-11-11 02:23 👤 Bot bhai install kyu nhi ho rha hai
+- 2026-11-11 01:30 👤 Vm audit
+- 2026-11-11 01:20 👤 ho gaya chowkidar
+- 2026-11-11 01:19 👤 jawab poll chalu
+- 2026-11-11 01:18 👤 🧪 Namoona
+- 2026-11-11 01:16 👤 yt comment login
+- 2026-11-11 01:10 👤 Naya exam card
+- 2026-11-11 01:09 👤 💬 Comment haal
+- 2026-11-10 19:26 👤 Like kon kon kar rha hai reels per
+- 2026-11-10 19:26 👤 💬 Comment haal
+- 2026-11-10 19:10 👤 🩺 Sab theek?
+- 2026-11-10 19:05 👤 💬 Comment haal
+- 2026-11-10 18:07 👤 ⏳ Pending
+- 2026-11-10 17:24 👤 🧪 Namoona
+- 2026-11-10 16:16 👤 📖 Poora menu
+- 2026-11-10 16:13 👤 ✅ Maine save kar liya' (2026-11-10)
+- 2026-11-10 16:13 👤 Maine save kar liya
+- 2026-11-10 16:12 👤 ho gaya gsc 10nov
+- 2026-11-10 16:08 👤 📖 Poora menu
+- 2026-11-10 16:08 👤 Ho gaya welcome pin
+- 2026-11-10 16:08 👤 Maine save kar liya
+- 2026-11-10 16:00 👤 Ho gaya fb group
+- 2026-11-10 15:59 👤 Ho gaya ga4
+- 2026-11-10 15:58 👤 ho gaya dm rok
+- 2026-11-10 15:56 👤 📖 Poora menu
+- 2026-11-10 15:54 👤 Bot bhai aaye koi video dekhkar website per hamare
+- 2026-11-10 14:19 👤 🧪 Namoona
+- 2026-11-10 14:11 👤 /jawab
+- 2026-11-10 13:58 👤 welcome pin
+- 2026-11-10 13:20 👤 Apne video ka pahla comment khud ek
+- 2026-11-10 13:19 👤 ho gaya analytics login
+- 2026-11-10 13:18 👤 ho gaya sunonatak warning
+- 2026-11-10 13:17 👤 ho gaya GSC wajah
+- 2026-11-10 13:16 👤 Ho gaya fb starts
+- 2026-11-10 13:02 👤 📖 Poora menu
+- 2026-11-10 12:39 👤 Mera kaam
+- 2026-11-10 12:38 👤 Bot bhai aaj link se kitne log aaye hai website per
+- 2026-11-10 09:47 👤 /analytics
+- 2026-11-10 09:09 👤 💬 Comment haal
+- 2026-11-10 07:45 👤 Backup password
+- 2026-11-10 07:19 👤 To bot bhai sabka lagakar kitna aa rha hai traffic
+- 2026-11-10 07:17 👤 Bot bhai video se koi aa rhe ya nhi batao
+- 2026-11-10 04:18 👤 ⚙️ Channel setup
+- 2026-11-10 04:08 👤 Hook bahas
+- 2026-11-10 04:07 👤 Hook bahes
+- 2026-11-10 04:07 👤 Hook rotate
+- 2026-11-10 04:06 👤 Sab theek hai
+- 2026-11-10 04:02 👤 Bot bhai kuch aaye link se log
+- 2026-11-10 02:36 👤 📖 Poora menu
+- 2026-11-09 19:33 👤 ho gaya GSC wakah
+- 2026-11-09 19:32 👤 ho gaya fb stars
+- 2026-11-09 19:32 👤 ho gaya fb starts
+- 2026-11-09 19:31 👤 ho gaya fb starts
+- 2026-11-09 19:31 👤 ho gaya labhlodeals review
+- 2026-11-09 19:30 👤 Mera kaam.
+- 2026-11-09 19:29 👤 ho gaya labhlodeals riview
+- 2026-11-09 19:28 👤 Mera kaam
+- 2026-11-09 19:20 👤 ho gaya bing support
+- 2026-11-09 19:19 👤 ho gaya fb status
+- 2026-11-09 19:18 👤 ho gaya w6
+- 2026-11-09 19:17 👤 Mera kaam
+- 2026-11-09 19:05 👤 Bot bhai aaj aaj video link se website per kitne log aaye
+- 2026-11-09 17:00 👤 yt comment login
+- 2026-11-09 16:48 👤 ho gaya data deletion
+- 2026-11-09 03:37 👤 📖 Poora menu
+- 2026-11-09 01:57 👤 Hamare video link se kitne log aaye website per
+- 2026-11-08 13:06 👤 Bot bhai hamare video k link se kitne log aaye aaj website per
+- 2026-11-08 06:00 👤 📖 Poora menu
+- 2026-11-08 04:59 👤 Gemini
+- 2026-11-07 22:58 👤 Long video banao
+- 2026-11-07 22:57 👤 💬 Comment haal
+- 2026-11-07 22:57 👤 📊 Aaj ka haal
+- 2026-11-07 22:57 👤 🩺 Sab theek?
+- 2026-11-07 22:56 👤 Bot bhai aajkal link se kam.log aa rhe kya website per
+- 2026-11-07 19:54 👤 Isme se website per kitne click huye video link se
+- 2026-11-07 19:49 👤 Kitne video gyi aaj total, aur total views kitne hai jod kar batao
+- 2026-11-07 19:47 👤 Bot bhai kaise ho
+- 2026-11-07 17:20 👤 📖 Poora menu
+- 2026-11-07 17:20 👤 Bot bhai hamare link se kitne log aaye aaj website eor
+- 2026-11-07 14:16 👤 🩺 Sab theek?
+- 2026-11-07 13:58 👤 Isme website telegram ka link bhi daal kar Do
+- 2026-11-07 13:57 👤 Total sabka link ek sath de do
+- 2026-11-07 13:00 👤 📖 Poora menu
+- 2026-11-07 12:59 👤 Link se kitne log aaye
+- 2026-11-07 12:58 👤 🩺 Sab theek?
+- 2026-11-07 10:18 👤 Aaj hamari website per link click karke kitni log aaye hai check karke batao kewal link wale
+- 2026-11-07 08:03 👤 🩺 Sab theek?
+- 2026-11-07 06:13 👤 🩺 Sab theek?
+- 2026-11-07 06:13 👤 📊 Aaj ka haal
+- 2026-11-07 05:24 👤 📖 Poora menu
+- 2026-11-07 05:23 👤 📖 Poora menu
+- 2026-11-07 05:23 👤 💬 Comment haal
+- 2026-11-07 04:31 👤 📖 Poora menu
+- 2026-11-06 20:11 👤 ho gaya fb stars
+- 2026-11-06 20:10 👤 Mera kaam
+- 2026-11-06 20:09 👤 Bot bhai kya haal chal hai
+- 2026-11-06 20:08 👤 Video k link se kitne log aaye hai bing se
+- 2026-11-06 20:07 👤 Video k link se kitne log aaye hai pinterest se
+- 2026-11-06 20:07 👤 Aaj hamari video se kitne log aaye hai
+- 2026-11-06 19:20 👤 📖 Poora menu
+- 2026-11-06 19:19 👤 🩺 Sab theek?
+- 2026-11-06 19:19 👤 📊 Aaj ka haal
+- 2026-11-06 17:27 👤 📊 Aaj ka haal
+- 2026-11-06 17:21 👤 📖 Poora menu
+- 2026-11-06 13:41 👤 📖 Poora menu
+- 2026-11-06 13:40 👤 Bot bhai kya chal rha hai aaj hamare video ke link se kitne log aaye website per
+- 2026-11-06 10:49 👤 Bot bhai traffic kuch aaya ya nhi
+- 2026-11-06 09:29 👤 bot bhai aaj hamare link se kitne log aaye website per
+- 2026-11-06 05:55 👤 Video link se kitne traffic aaye
+- 2026-11-06 05:54 👤 Bot bhai pintrest se kitna traffic aa rha hai
+- 2026-11-06 05:18 👤 Video link se website per kitne log aaye
+- 2026-11-06 05:18 👤 Hamare website per log kyu nhi aa rhe hai bataye
+- 2026-11-06 05:17 👤 SEO sheekh
+- 2026-11-06 05:17 👤 Awo sheekh
+- 2026-11-06 05:16 👤 /privacy
+- 2026-11-06 05:15 👤 📖 Poora menu
+- 2026-11-06 05:15 👤 💬 Comment haal
+- 2026-11-06 05:15 👤 📊 Aaj ka haal
+- 2026-11-06 05:14 👤 🩺 Sab theek?
+- 2026-11-06 05:09 👤 yt comment login
+- 2026-11-06 05:07 👤 /jawab
+- 2026-11-06 05:07 👤 canary
+- 2026-11-06 05:07 👤 features
+- 2026-11-06 05:02 👤 site scan
+- 2026-11-06 05:00 👤 jawab poll band
+- 2026-11-06 04:55 👤 🧪 Namoona
+- 2026-11-06 04:54 👤 jawab digest chalu
+- 2026-11-06 04:53 👤 privacy ig theek
+- 2026-11-06 04:49 👤 yt comment login
+- 2026-11-06 04:49 👤 canary
+- 2026-11-06 04:48 👤 features
+- 2026-11-06 04:29 👤 📖 Poora menu
